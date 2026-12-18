@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-12-18T17:47:58.317081+00:00",
+  "crs": "WGS84 (EPSG:4326 / CRS84)",
+  "sources": [
+    {
+      "id": "datta07-maharashtra-districts",
+      "dataset": "Maharashtra Districts GeoJSON",
+      "url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_DISTRICTS.geojson",
+      "license": "MIT License",
+      "license_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/LICENSE",
+      "raw_sha256": "bc977fbb44c5441e0f997074570c6db4a31ba6aebe88c0d0ad03b569960e9ebe",
+      "administrative_vintage": "Census 2011 + Palghar (2014), normalized to 2023-2024 official Maharashtra district names",
+      "retrieved_at": "2026-12-18",
+      "output_file": "data/geojson/maharashtra_districts.geojson",
+      "feature_count": 36
+    },
+    {
+      "id": "datta07-maharashtra-subdistricts",
+      "dataset": "Maharashtra Sub-Districts (Talukas) GeoJSON",
+      "url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+      "license": "MIT License",
+      "license_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/LICENSE",
+      "raw_sha256": "014975245b515b77965942994b54155d2c793d2efb3d2d4f95e4ab53f0ef2b3e",
+      "administrative_vintage": "Census 2011 + Palghar (2014) sub-districts split by district",
+      "retrieved_at": "2026-12-18",
+      "output_directory": "data/geojson/talukas/",
+      "district_files_count": 36,
+      "total_taluka_features": 357,
+      "cleaning_notes": [
+        "Excluded 1 upstream Karnataka border polygon (stname='KARNATAKA', dtname='Vijayapura').",
+        "Dissolved 3 Mumbai Suburban island/coastal fragments sharing sdtcode11='05927' into a single MultiPolygon.",
+        "Normalized 'Mawal' -> 'Maval' (Pune) and 'Greater Mumbai' -> 'Mumbai City' for canonical display.",
+        "Simplified polygons using Shapely preserve_topology=True and rounded coordinates to 5 decimal places."
+      ],
+      "excluded_upstream_features": [
+        {
+          "reason": "Non-Maharashtra state border polygon included in upstream file",
+          "stname": "KARNATAKA",
+          "dtname": "Vijayapura",
+          "sdtname": "Indi"
+        }
+      ]
+    }
+  ],
+  "license_text": "MIT License\n\nCopyright (c) 2022\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+}

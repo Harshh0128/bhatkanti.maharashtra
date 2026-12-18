@@ -1,0 +1,141 @@
+/* One motion vocabulary shared with components/cinema/motion.ts. */
+:root { --cinema-ease: cubic-bezier(.22, 1, .36, 1); }
+#districts, #district-destinations { scroll-margin-top: 105px; }
+.eyebrow { display: block; color: var(--accent-ink); font-size: .69rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; margin-bottom: 10px; }
+.district-origin { pointer-events: none; z-index: 60; overflow: hidden; }
+.district-origin img { width: 100%; height: 100%; object-fit: cover; }
+.district-hero { isolation: isolate; position: relative; min-height: min(690px, 78svh); margin-top: 24px; display: flex; align-items: end; color: white; border-radius: 28px; background: #163b3d; }
+.district-hero-photo { position: absolute; inset: 0; overflow: hidden; z-index: -2; }
+.district-parallax, .district-ken-burns { position: absolute; inset: 0; }
+.district-ken-burns { animation: district-zoom 16s var(--cinema-ease) both; }
+.district-hero-photo img, .district-hero-photo .photo-placeholder { width: 100%; height: 100%; object-fit: cover; }
+.district-hero-photo .photo-placeholder { color: #f0d9c4; background-color: #174a51; }
+.district-hero-shade { position: absolute; inset: 0; border-radius: inherit; z-index: -1; background: linear-gradient(90deg, #092329c9, #10252318 85%), linear-gradient(0deg, #092329d6, transparent 80%); }
+.district-back { position: absolute; top: 24px; left: 30px; display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border: 1px solid #ffffff70; border-radius: 999px; background: #0e252838; color: white; font-size: .78rem; backdrop-filter: blur(10px); transition: background .18s; }
+.district-back:hover { background: #0e25287a; }
+.district-hero-copy { padding: 85px 52px 52px; max-width: 820px; }
+.district-hero-copy .eyebrow { color: #f2e5d7; }
+.district-hero-copy h1 { color: white; font-size: clamp(2.7rem, 6.5vw, 6rem); font-weight: 500; line-height: 1.06; letter-spacing: -.045em; text-wrap: balance; overflow-wrap: anywhere; }
+.district-hero-copy h1:focus { outline: none; }
+.district-marathi { display: block; margin-top: 12px; font-size: 1.1rem; color: #f4e4ce; }
+.district-hero-copy > p { max-width: 580px; margin: 18px 0; font-size: clamp(.9rem, 1.3vw, 1rem); line-height: 1.75; color: #f8f2e8; }
+.district-location { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; color: #f8f2e8; font-size: .76rem; }
+.district-location .technical { padding-left: 14px; border-left: 1px solid #ffffff60; font-size: .66rem; }
+.district-hero .hero-actions { margin-top: 25px; }
+.district-hero .button.primary { background: #932c17; border-color: #af5b42; color: white; }
+.district-map-link { color: white; background: #ffffff16; border-color: #ffffff60; }
+.district-map-link:hover { background: #ffffff2a; }
+.cinema-credit { position: absolute; bottom: 14px; right: 20px; font-size: .58rem; color: #fff; background: #09232988; border-radius: 8px; padding: 4px 7px; max-width: calc(100% - 40px); text-align: right; }
+.cinema-credit:hover { text-decoration: underline; }
+@keyframes district-zoom { from { transform: scale(1.015); } to { transform: scale(1.065); } }
+
+.district-directory { margin-bottom: 64px; }
+.district-directory .search-field { width: min(280px, 100%); }
+.district-card-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.district-card { display: block; width: 100%; aspect-ratio: 1 / 1.15; border-radius: 24px; position: relative; overflow: hidden; text-align: left; isolation: isolate; color: #fff; background: #164c52; transition: transform .32s var(--cinema-ease), box-shadow .32s; }
+.district-card > img, .district-card > .photo-placeholder { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform .6s var(--cinema-ease); }
+.district-card .photo-placeholder { background-color: #174a51; color: #f0d9c4; }
+.district-card:hover, .district-card:focus-visible { transform: translateY(-5px); box-shadow: 0 18px 32px -14px #183f4960; }
+.district-card:hover > img, .district-card:focus-visible > img { transform: scale(1.055); }
+.district-card-shade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, #0b202be8, transparent 85%); }
+.district-card-count { position: absolute; top: 18px; left: 18px; font-size: .62rem; padding: 5px 9px; background: #0b202b68; border: 1px solid #ffffff40; border-radius: 99px; }
+.district-card-copy { position: absolute; inset: auto 22px 22px; display: grid; gap: 14px; }
+.district-card-name { font-family: Fraunces, 'Noto Sans Devanagari', serif; font-size: clamp(1.4rem, 2.15vw, 2rem); line-height: 1.1; letter-spacing: -.03em; transform: translateY(5px); transition: transform .45s var(--cinema-ease); }
+.district-card-cta { display: flex; align-items: center; justify-content: space-between; font-size: .73rem; padding-top: 12px; border-top: 1px solid #ffffff50; color: #f5e8d8; }
+.district-card-cta svg { transition: transform .32s var(--cinema-ease); }
+.district-card:hover .district-card-name, .district-card:focus-visible .district-card-name { transform: translateY(0); }
+.district-card:hover .district-card-cta svg, .district-card:focus-visible .district-card-cta svg { transform: translate(3px, -3px); }
+
+.cinema-collection { margin-top: 50px; }
+.drag-hint { display: flex; gap: 8px; align-items: center; font-size: .73rem; color: var(--muted); }
+.cinema-track { position: relative; display: flex; gap: 24px; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; padding: 12px 13% 20px; scrollbar-width: none; cursor: grab; touch-action: pan-x pan-y; }
+.cinema-track::-webkit-scrollbar { display: none; }
+.cinema-track:active { cursor: grabbing; }
+.cinema-slide { position: relative; isolation: isolate; flex: 0 0 100%; min-width: 0; height: clamp(350px, 39vw, 500px); scroll-snap-align: center; border-radius: 24px; color: white; background: #174a51; transform: scale(.94); opacity: .6; transition: transform .72s var(--cinema-ease), opacity .6s var(--cinema-ease); }
+.cinema-slide.is-active { transform: scale(1); opacity: 1; }
+.cinema-slide-photo { position: absolute; inset: 0; overflow: hidden; z-index: -2; }
+.cinema-slide-parallax, .cinema-slide-photo img, .cinema-slide-photo .photo-placeholder { width: 100%; height: 100%; object-fit: cover; }
+.cinema-slide-photo .photo-placeholder { color: #efe3cc; background-color: #174a51; padding-bottom: 180px; }
+.cinema-slide-shade { position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: linear-gradient(0deg, #071d26ed, #10262920 90%); }
+.cinema-slide-number { position: absolute; top: 24px; right: 26px; font-size: .75rem; padding: 6px 10px; border-radius: 99px; background: #0b202b66; }
+.cinema-slide-copy { position: absolute; left: 36px; right: 36px; bottom: 30px; }
+.cinema-category { display: inline-flex; align-items: center; gap: 7px; text-transform: uppercase; letter-spacing: .12em; font-size: .65rem; }
+.cinema-slide-copy h3 { color: #fff; font-size: clamp(1.7rem, 3.3vw, 3rem); line-height: 1.12; letter-spacing: -.025em; font-weight: 500; margin: 10px 0; text-wrap: balance; }
+.cinema-slide-copy p { color: #f5eee3; max-width: 590px; font-size: .85rem; line-height: 1.65; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.cinema-explore { margin-top: 18px; background: #fcf9f4; color: #932c17; border-color: #fcf9f4; }
+.cinema-explore:hover { background: #f4e4d5; }
+.cinema-controls { display: flex; align-items: center; gap: 24px; padding: 2px 13% 20px; }
+.cinema-controls > .technical { color: var(--muted); font-size: .68rem; white-space: nowrap; }
+.cinema-controls .button-row { flex-wrap: nowrap; margin: 0; gap: 8px; }
+.cinema-controls .icon-button { width: 42px; height: 42px; border: 1px solid var(--line); border-radius: 50%; }
+.cinema-controls .icon-button:disabled { opacity: .35; }
+.cinema-progress { flex: 1; height: 2px; background: var(--line); overflow: hidden; }
+.cinema-progress span { display: block; height: 100%; width: 100%; background: var(--primary); transform-origin: left; }
+.destination-thumbnails { position: relative; display: flex; gap: 12px; overflow: auto; padding: 6px 2px 12px; margin-inline: 13%; scrollbar-width: thin; }
+.destination-thumbnails button { position: relative; flex: 0 0 110px; aspect-ratio: 1.45; border-radius: 11px; overflow: hidden; background: #174a51; isolation: isolate; opacity: .58; transition: opacity .18s; border: 2px solid transparent; }
+.destination-thumbnails button[aria-pressed='true'] { opacity: 1; outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+.destination-thumbnails button:hover, .destination-thumbnails button:focus-visible { opacity: 1; }
+.destination-thumbnails img, .destination-thumbnails .photo-placeholder { width: 100%; height: 100%; object-fit: cover; }
+.destination-thumbnails .photo-placeholder span { display: none; }
+.destination-thumbnails button > span { position: absolute; bottom: 0; left: 0; right: 0; padding: 10px 4px 4px; background: linear-gradient(transparent, #092329e8); color: white; font-size: .58rem; line-height: 1.2; }
+.cinema-source { text-align: right; margin: 8px 13% 0; font-size: .62rem; color: var(--muted); }
+.cinema-source a:hover { text-decoration: underline; }
+.cinema-loading { min-height: 440px; margin: 42px 13%; border-radius: 24px; background: var(--soft); }
+
+.detail-overlay { position: fixed; inset: 0; z-index: 100; display: flex; justify-content: end; }
+.detail-overlay .modal.detail-drawer { display: block; position: relative; inset: auto; animation: none; overflow-y: auto; overflow-x: hidden; scrollbar-gutter: stable; }
+.detail-back-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 18px; }
+.detail-back-row .text-link { display: inline-flex; align-items: center; gap: 6px; font-size: .77rem; }
+.detail-drawer .modal-top { position: relative; }
+.detail-shared-photo { overflow: hidden; }
+.detail-drawer .detail-gallery .detail-shared-photo img { border-radius: 0; }
+.detail-drawer .detail-section { animation: detail-reveal .45s var(--cinema-ease) both; }
+.detail-drawer .detail-section:nth-of-type(2) { animation-delay: .08s; }
+.detail-drawer .detail-section:nth-of-type(3) { animation-delay: .16s; }
+.detail-drawer .detail-section:nth-of-type(4) { animation-delay: .24s; }
+@keyframes detail-reveal { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+
+@media (max-width: 980px) {
+  .district-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .district-hero { min-height: 570px; }
+  .district-hero-copy { padding: 80px 32px 48px; }
+  .cinema-track { padding-inline: 7%; gap: 16px; }
+  .cinema-controls { padding-inline: 7%; }
+  .destination-thumbnails { margin-inline: 7%; }
+  .cinema-source { margin-inline: 7%; }
+}
+@media (max-width: 550px) {
+  #districts, #district-destinations { scroll-margin-top: 125px; }
+  .district-hero { margin-top: 14px; min-height: min(660px, 80svh); border-radius: 22px; }
+  .district-hero-copy { padding: 82px 22px 40px; }
+  .district-hero-copy h1 { font-size: clamp(2.6rem, 10vw, 3.3rem); }
+  .district-back { left: 18px; top: 18px; }
+  .district-hero-copy > p { font-size: .83rem; margin-block: 14px; line-height: 1.65; }
+  .district-location .technical { border: 0; padding: 0; flex-basis: 100%; }
+  .district-hero-copy .hero-actions { gap: 8px; }
+  .district-hero .hero-actions .button { font-size: .72rem; padding-inline: 10px; }
+  .cinema-credit { font-size: .5rem; bottom: 10px; right: 14px; }
+  .district-card-grid { gap: 12px; }
+  .district-card { border-radius: 18px; aspect-ratio: .76; }
+  .district-card-copy { inset: auto 13px 15px; gap: 8px; }
+  .district-card-name { font-size: 1.4rem; }
+  .district-card-count { top: 12px; left: 10px; font-size: .5rem; }
+  .district-card-cta { font-size: .6rem; padding-top: 9px; }
+  .district-directory .section-heading { gap: 16px; }
+  .cinema-collection { margin-top: 34px; }
+  .drag-hint { font-size: .65rem; }
+  .cinema-track { padding-inline: 2%; gap: 8px; }
+  .cinema-slide { height: 440px; }
+  .cinema-slide-copy { left: 22px; right: 22px; bottom: 24px; }
+  .cinema-slide-copy p { font-size: .78rem; -webkit-line-clamp: 3; }
+  .cinema-slide-number { right: 18px; top: 18px; font-size: .66rem; }
+  .cinema-controls { padding-inline: 2%; gap: 12px; }
+  .cinema-controls > .technical { font-size: .6rem; }
+  .destination-thumbnails { margin-inline: 2%; gap: 10px; }
+  .destination-thumbnails button { flex-basis: 86px; }
+  .cinema-source { margin-inline: 2%; font-size: .55rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .district-ken-burns, .detail-drawer .detail-section { animation: none; }
+  .district-card:hover, .district-card:focus-visible, .district-card:hover > img, .district-card:focus-visible > img, .district-card-name, .cinema-slide { transform: none; }
+}

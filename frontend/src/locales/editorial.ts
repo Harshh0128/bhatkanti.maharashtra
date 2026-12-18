@@ -1,0 +1,43 @@
+export const editorialEn = {
+  tagline: 'Discover the soul of Maharashtra.',
+  exploreMap: 'Explore Maharashtra', discoverMore: 'Discover More', browseMap: 'Browse the map',
+  collection: 'Featured destinations', collectionIntro: 'From mountain strongholds to the Konkan coast, find a place worth the journey.',
+  viewAll: 'All destinations', visit: 'Explore Details', featuredPlace: 'Featured place',
+  browseRegion: 'Explore by region', refine: 'Filter by category', photoCredit: 'Photo credit',
+  findYourRegion: 'Discover by district', mapText: 'Choose a district on the map or by name to explore its talukas and destinations.',
+  catalogText: 'Browse verified places across Maharashtra by region, category or name.',
+  gemsText: 'Explore quieter corners of Maharashtra, from little-known forts to forest escapes.',
+  sources: 'Data & credits', coverage: 'Dataset coverage', photoCredits: 'Photography credits',
+  about: 'Explore verified destinations across Maharashtra’s 36 districts.',
+  regions: {
+    all: { name: 'All Maharashtra', title: 'Maharashtra,', emphasis: 'Beyond the Ordinary.', text: 'Follow the ridges of the Sahyadri, find ancient shrines carved into stone, and take the long way to the Konkan coast.' },
+    sahyadri: { name: 'Sahyadri', title: 'Into the Sahyadri,', emphasis: 'Along the ridge.', text: 'Trace the hill forts, forest trails, and high plateaus of Maharashtra’s Western Ghats.' },
+    konkan: { name: 'Konkan', title: 'The Konkan Coast,', emphasis: 'Between tide and land.', text: 'Follow the Arabian Sea past sandy shores, coastal forts, and the forests of the Konkan.' },
+    western: { name: 'Western Maharashtra', title: 'Western Maharashtra,', emphasis: 'From fort to meadow.', text: 'Explore hilltop strongholds, flowering plateaus, and temple towns across western Maharashtra.' },
+    marathwada: { name: 'Marathwada', title: 'Marathwada,', emphasis: 'Carved in stone.', text: 'Discover cave temples, old fortifications, and heritage sites across the Deccan.' },
+    vidarbha: { name: 'Vidarbha', title: 'Vidarbha,', emphasis: 'Into the wild.', text: 'Explore forest reserves, peaceful lakes, and historic stops across eastern Maharashtra.' },
+    khandesh: { name: 'Khandesh', title: 'Khandesh,', emphasis: 'Along the Satpura.', text: 'Discover northern Maharashtra’s hill stations, forest paths, and river valleys.' },
+  },
+}
+
+export const editorialMr = {
+  tagline: 'महाराष्ट्राचा आत्मा अनुभवा.',
+  exploreMap: 'महाराष्ट्र फिरा', discoverMore: 'आणखी शोधा', browseMap: 'नकाशावर पाहा',
+  collection: 'निवडक पर्यटन स्थळे', collectionIntro: 'डोंगरी किल्ल्यांपासून कोकण किनाऱ्यापर्यंत, तुमच्या पुढच्या भटकंतीचे ठिकाण निवडा.',
+  viewAll: 'सर्व पर्यटन स्थळे', visit: 'सविस्तर पाहा', featuredPlace: 'निवडक स्थळ',
+  browseRegion: 'प्रदेशानुसार शोधा', refine: 'प्रकारानुसार गाळा', photoCredit: 'छायाचित्राचे श्रेय',
+  findYourRegion: 'जिल्ह्यानुसार भटकंती', mapText: 'तालुके आणि पर्यटन स्थळे पाहण्यासाठी नकाशावर किंवा यादीत जिल्हा निवडा.',
+  catalogText: 'प्रदेश, प्रकार किंवा नावानुसार महाराष्ट्रातील पडताळलेली पर्यटन स्थळे शोधा.',
+  gemsText: 'अपरिचित किल्ले, जंगलवाटा आणि महाराष्ट्रातील निवांत ठिकाणे शोधा.',
+  sources: 'माहिती आणि श्रेय', coverage: 'माहितीची व्याप्ती', photoCredits: 'छायाचित्रांचे श्रेय',
+  about: 'महाराष्ट्रातील ३६ जिल्ह्यांमधील पडताळलेली पर्यटन स्थळे शोधा.',
+  regions: {
+    all: { name: 'संपूर्ण महाराष्ट्र', title: 'महाराष्ट्र,', emphasis: 'नेहमीपेक्षा निराळा.', text: 'सह्याद्रीच्या रांगा, दगडात कोरलेली प्राचीन देवळे आणि कोकणच्या समुद्रकिनाऱ्यांकडे जाणाऱ्या वाटा शोधा.' },
+    sahyadri: { name: 'सह्याद्री', title: 'सह्याद्रीच्या रांगा,', emphasis: 'गडवाटांची भटकंती.', text: 'पश्चिम घाटातील डोंगरी किल्ले, जंगलवाटा आणि उंच पठारे शोधा.' },
+    konkan: { name: 'कोकण', title: 'कोकण किनारा,', emphasis: 'लाटांच्या सान्निध्यात.', text: 'अरबी समुद्राच्या किनाऱ्यांवरील वाळूचे पट्टे, सागरी किल्ले आणि कोकणची जंगले पाहा.' },
+    western: { name: 'पश्चिम महाराष्ट्र', title: 'पश्चिम महाराष्ट्र,', emphasis: 'गडांपासून पठारांपर्यंत.', text: 'पश्चिम महाराष्ट्रातील गडकिल्ले, फुलांची पठारे आणि मंदिरांची गावे फिरा.' },
+    marathwada: { name: 'मराठवाडा', title: 'मराठवाडा,', emphasis: 'दगडात कोरलेला वारसा.', text: 'दख्खनमधील लेणी, प्राचीन तटबंदी आणि वारसास्थळे शोधा.' },
+    vidarbha: { name: 'विदर्भ', title: 'विदर्भ,', emphasis: 'रानाच्या वाटेवर.', text: 'पूर्व महाराष्ट्रातील अभयारण्ये, शांत तलाव आणि ऐतिहासिक ठिकाणे पाहा.' },
+    khandesh: { name: 'खानदेश', title: 'खानदेश,', emphasis: 'सातपुड्याच्या कुशीत.', text: 'उत्तर महाराष्ट्रातील थंड हवेची ठिकाणे, जंगलवाटा आणि नदीखोरी शोधा.' },
+  },
+}

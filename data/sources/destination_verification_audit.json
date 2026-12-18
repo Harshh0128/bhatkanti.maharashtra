@@ -1,0 +1,342 @@
+{
+  "verified_at": "2026-12-18",
+  "total_candidates": 286,
+  "verified_count": 231,
+  "excluded_count": 55,
+  "districts_covered": 36,
+  "counts_per_district": {
+    "ahilyanagar": 8,
+    "akola": 5,
+    "amravati": 7,
+    "beed": 4,
+    "bhandara": 4,
+    "buldhana": 6,
+    "chandrapur": 6,
+    "chhatrapati-sambhajinagar": 9,
+    "dharashiv": 5,
+    "dhule": 4,
+    "gadchiroli": 1,
+    "gondia": 5,
+    "hingoli": 6,
+    "jalgaon": 5,
+    "jalna": 3,
+    "kolhapur": 10,
+    "latur": 5,
+    "mumbai-city": 10,
+    "mumbai-suburban": 10,
+    "nagpur": 9,
+    "nanded": 4,
+    "nandurbar": 4,
+    "nashik": 10,
+    "palghar": 8,
+    "parbhani": 6,
+    "pune": 12,
+    "raigad": 10,
+    "ratnagiri": 8,
+    "sangli": 6,
+    "satara": 9,
+    "sindhudurg": 6,
+    "solapur": 7,
+    "thane": 9,
+    "wardha": 4,
+    "washim": 3,
+    "yavatmal": 3
+  },
+  "excluded_candidates": [
+    {
+      "name_en": "Titwala Siddhivinayak Mahaganpati Temple",
+      "district": "thane",
+      "reason": "Wikipedia article 'Titwala Ganesh Temple' not found"
+    },
+    {
+      "name_en": "Dabhosa Waterfall",
+      "district": "palghar",
+      "reason": "Wikipedia article 'Dabhosa Waterfall' not found"
+    },
+    {
+      "name_en": "Mahalaxmi Temple, Dahanu",
+      "district": "palghar",
+      "reason": "Wikipedia article 'Mahalaxmi Temple, Dahanu' not found"
+    },
+    {
+      "name_en": "Thibaw Palace",
+      "district": "ratnagiri",
+      "reason": "Wikipedia article 'Thibaw Palace' not found"
+    },
+    {
+      "name_en": "Pawas",
+      "district": "ratnagiri",
+      "reason": "Wikipedia article 'Pawas' not found"
+    },
+    {
+      "name_en": "Devbag Beach",
+      "district": "sindhudurg",
+      "reason": "Wikipedia article 'Devbag' not found"
+    },
+    {
+      "name_en": "Amboli, Sindhudurg",
+      "district": "sindhudurg",
+      "reason": "Wikipedia article 'Amboli, Maharashtra' not found"
+    },
+    {
+      "name_en": "Nivati Fort",
+      "district": "sindhudurg",
+      "reason": "Wikipedia article 'Nivati' not found"
+    },
+    {
+      "name_en": "Bharadi Devi Temple, Anganewadi",
+      "district": "sindhudurg",
+      "reason": "Wikipedia article 'Anganewadi' not found"
+    },
+    {
+      "name_en": "Thoseghar Waterfall",
+      "district": "satara",
+      "reason": "Wikipedia article 'Thoseghar waterfalls' not found"
+    },
+    {
+      "name_en": "Dandoba Hills",
+      "district": "sangli",
+      "reason": "Wikipedia article 'Dandoba Hills Forest Reserve' not found"
+    },
+    {
+      "name_en": "Solapur Fort",
+      "district": "solapur",
+      "reason": "Wikipedia article 'Solapur Fort' not found"
+    },
+    {
+      "name_en": "Randha Falls",
+      "district": "ahilyanagar",
+      "reason": "Wikipedia article 'Randha Falls' not found"
+    },
+    {
+      "name_en": "Amruteshwar Temple, Ratanwadi",
+      "district": "ahilyanagar",
+      "reason": "Wikipedia article 'Amruteshwar temple' not found"
+    },
+    {
+      "name_en": "Laling Fort",
+      "district": "dhule",
+      "coords": [
+        20.48,
+        74.44
+      ],
+      "reason": "Coordinates (20.4800, 74.4400) fall outside district 'dhule' boundary"
+    },
+    {
+      "name_en": "Bhamer Fort",
+      "district": "dhule",
+      "reason": "Wikipedia article 'Bhamer' not found"
+    },
+    {
+      "name_en": "Sita Khai",
+      "district": "nandurbar",
+      "reason": "Wikipedia article 'Sita Khai' not found"
+    },
+    {
+      "name_en": "Astamba",
+      "district": "nandurbar",
+      "reason": "Wikipedia article 'Astamba' not found"
+    },
+    {
+      "name_en": "Unapdev",
+      "district": "jalgaon",
+      "coords": [
+        21.73,
+        74.4414
+      ],
+      "reason": "Coordinates (21.7300, 74.4414) fall outside district 'jalgaon' boundary"
+    },
+    {
+      "name_en": "Changdev Temple",
+      "district": "jalgaon",
+      "reason": "No verified WGS84 coordinates in Wikipedia/Wikidata"
+    },
+    {
+      "name_en": "Pal Hill Station",
+      "district": "jalgaon",
+      "reason": "Wikipedia article 'Pal, Maharashtra' not found"
+    },
+    {
+      "name_en": "Bhadra Maruti Temple, Khuldabad",
+      "district": "chhatrapati-sambhajinagar",
+      "reason": "Wikipedia article 'Bhadra Maruti' not found"
+    },
+    {
+      "name_en": "Jamb Samarth",
+      "district": "jalna",
+      "reason": "Wikipedia article 'Jamb, Jalna' not found"
+    },
+    {
+      "name_en": "Rajur Ganpati Temple",
+      "district": "jalna",
+      "reason": "Wikipedia article 'Rajur, Jalna' not found"
+    },
+    {
+      "name_en": "Jafrabad Fort",
+      "district": "jalna",
+      "reason": "Wikipedia article 'Jafrabad, Maharashtra' not found"
+    },
+    {
+      "name_en": "Kapildhara Waterfall, Beed",
+      "district": "beed",
+      "reason": "Wikipedia article 'Kapildhara' not found"
+    },
+    {
+      "name_en": "Dharur Fort",
+      "district": "beed",
+      "reason": "No verified WGS84 coordinates in Wikipedia/Wikidata"
+    },
+    {
+      "name_en": "Naigaon Peacock Sanctuary",
+      "district": "beed",
+      "coords": [
+        18.335,
+        74.37083333
+      ],
+      "reason": "Coordinates (18.3350, 74.3708) fall outside district 'beed' boundary"
+    },
+    {
+      "name_en": "Ausa Fort",
+      "district": "latur",
+      "reason": "Wikipedia article 'Ausa Fort' not found"
+    },
+    {
+      "name_en": "Kunthalgiri",
+      "district": "dharashiv",
+      "coords": [
+        17.35,
+        75.16
+      ],
+      "reason": "Coordinates (17.3500, 75.1600) fall outside district 'dharashiv' boundary"
+    },
+    {
+      "name_en": "Yedshi Ramling Ghat Sanctuary",
+      "district": "dharashiv",
+      "reason": "Wikipedia article 'Yedshi Ramling Ghat Wildlife Sanctuary' not found"
+    },
+    {
+      "name_en": "Sahastrakund Waterfall",
+      "district": "nanded",
+      "reason": "Wikipedia article 'Sahastrakund' not found"
+    },
+    {
+      "name_en": "Hottal Siddheshwar Temple",
+      "district": "nanded",
+      "reason": "Wikipedia article 'Hottal' not found"
+    },
+    {
+      "name_en": "Vishnupuri Dam",
+      "district": "nanded",
+      "reason": "Wikipedia article 'Vishnupuri Dam' not found"
+    },
+    {
+      "name_en": "Ambadevi Temple, Amravati",
+      "district": "amravati",
+      "reason": "Wikipedia article 'Ambadevi temple' not found"
+    },
+    {
+      "name_en": "Katepurna Wildlife Sanctuary",
+      "district": "akola",
+      "reason": "Wikipedia article 'Katepurna Wildlife Sanctuary' not found"
+    },
+    {
+      "name_en": "Sailani Baba Dargah",
+      "district": "buldhana",
+      "reason": "Wikipedia article 'Sailani Baba' not found"
+    },
+    {
+      "name_en": "Antariksha Parshwanath Temple, Shirpur",
+      "district": "washim",
+      "reason": "Wikipedia article 'Shirpur Jain' not found"
+    },
+    {
+      "name_en": "Karanja Lad",
+      "district": "washim",
+      "reason": "Wikipedia article 'Karanja, Washim' not found"
+    },
+    {
+      "name_en": "Pohradevi",
+      "district": "washim",
+      "reason": "Wikipedia article 'Pohradevi' not found"
+    },
+    {
+      "name_en": "Tipeshwar Wildlife Sanctuary",
+      "district": "yavatmal",
+      "reason": "Wikipedia article 'Tipeshwar Wildlife Sanctuary' not found"
+    },
+    {
+      "name_en": "Bembla Dam",
+      "district": "yavatmal",
+      "reason": "Wikipedia article 'Bembla Dam' not found"
+    },
+    {
+      "name_en": "Wani Ranganathaswamy Temple",
+      "district": "yavatmal",
+      "reason": "No verified WGS84 coordinates in Wikipedia/Wikidata"
+    },
+    {
+      "name_en": "Central Museum, Nagpur",
+      "district": "nagpur",
+      "reason": "Wikipedia article 'Central Museum, Nagpur' not found"
+    },
+    {
+      "name_en": "Vishwa Shanti Stupa, Wardha",
+      "district": "wardha",
+      "coords": [
+        25.0045,
+        85.44459
+      ],
+      "reason": "Coordinates (25.0045, 85.4446) fall outside district 'wardha' boundary"
+    },
+    {
+      "name_en": "Kelzar Ganpati Temple",
+      "district": "wardha",
+      "reason": "Wikipedia article 'Kelzar' not found"
+    },
+    {
+      "name_en": "Ambagad Fort",
+      "district": "bhandara",
+      "reason": "Wikipedia article 'Ambagad' not found"
+    },
+    {
+      "name_en": "Ravanwadi Dam",
+      "district": "bhandara",
+      "reason": "No verified WGS84 coordinates in Wikipedia/Wikidata"
+    },
+    {
+      "name_en": "Hazra Falls",
+      "district": "gondia",
+      "reason": "Wikipedia article 'Hazra Falls' not found"
+    },
+    {
+      "name_en": "Anandwan, Warora",
+      "district": "chandrapur",
+      "reason": "No verified WGS84 coordinates in Wikipedia/Wikidata"
+    },
+    {
+      "name_en": "Markanda Temple",
+      "district": "gadchiroli",
+      "reason": "Wikipedia article 'Markanda, Maharashtra' not found"
+    },
+    {
+      "name_en": "Chaprala Wildlife Sanctuary",
+      "district": "gadchiroli",
+      "reason": "Wikipedia article 'Chaprala Wildlife Sanctuary' not found"
+    },
+    {
+      "name_en": "Bhamragarh Wildlife Sanctuary",
+      "district": "gadchiroli",
+      "reason": "Wikipedia article 'Bhamragarh Wildlife Sanctuary' not found"
+    },
+    {
+      "name_en": "Vairagad Fort",
+      "district": "gadchiroli",
+      "reason": "Wikipedia article 'Vairagad' not found"
+    },
+    {
+      "name_en": "Hemalkasa (Lok Biradari Prakalp)",
+      "district": "gadchiroli",
+      "reason": "No verified WGS84 coordinates in Wikipedia/Wikidata"
+    }
+  ]
+}

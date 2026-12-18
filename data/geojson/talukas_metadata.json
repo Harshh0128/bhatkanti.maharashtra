@@ -1,0 +1,3215 @@
+[
+  {
+    "district_slug": "ahilyanagar",
+    "name_en": "Akola",
+    "slug": "akola",
+    "latitude": 19.50105,
+    "longitude": 73.87464,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "ahilyanagar",
+    "name_en": "Jamkhed",
+    "slug": "jamkhed",
+    "latitude": 18.67169,
+    "longitude": 75.35253,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "ahilyanagar",
+    "name_en": "Karjat",
+    "slug": "karjat",
+    "latitude": 18.57881,
+    "longitude": 75.00302,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "ahilyanagar",
+    "name_en": "Kopargaon",
+    "slug": "kopargaon",
+    "latitude": 19.83965,
+    "longitude": 74.48277,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "ahilyanagar",
+    "name_en": "Nagar",
+    "slug": "nagar",
+    "latitude": 19.04243,
+    "longitude": 74.74266,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "ahilyanagar",
+    "name_en": "Nevasa",
+    "slug": "nevasa",
+    "latitude": 19.46777,
+    "longitude": 74.96327,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "ahilyanagar",
+    "name_en": "Parner",
+    "slug": "parner",
+    "latitude": 19.09095,
+    "longitude": 74.39354,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "ahilyanagar",
+    "name_en": "Pathardi",
+    "slug": "pathardi",
+    "latitude": 19.15504,
+    "longitude": 75.1339,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "ahilyanagar",
+    "name_en": "Rahta",
+    "slug": "rahta",
+    "latitude": 19.6716,
+    "longitude": 74.5087,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "ahilyanagar",
+    "name_en": "Rahuri",
+    "slug": "rahuri",
+    "latitude": 19.4033,
+    "longitude": 74.61034,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "ahilyanagar",
+    "name_en": "Sangamner",
+    "slug": "sangamner",
+    "latitude": 19.49014,
+    "longitude": 74.24625,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "ahilyanagar",
+    "name_en": "Shevgaon",
+    "slug": "shevgaon",
+    "latitude": 19.37714,
+    "longitude": 75.31513,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "ahilyanagar",
+    "name_en": "Shrigonda",
+    "slug": "shrigonda",
+    "latitude": 18.67729,
+    "longitude": 74.6703,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "ahilyanagar",
+    "name_en": "Shrirampur",
+    "slug": "shrirampur",
+    "latitude": 19.6392,
+    "longitude": 74.69978,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "akola",
+    "name_en": "Akola",
+    "slug": "akola",
+    "latitude": 20.7172,
+    "longitude": 77.12253,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "akola",
+    "name_en": "Akot",
+    "slug": "akot",
+    "latitude": 21.0471,
+    "longitude": 77.05762,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "akola",
+    "name_en": "Balapur",
+    "slug": "balapur",
+    "latitude": 20.73465,
+    "longitude": 76.82992,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "akola",
+    "name_en": "Barshitakli",
+    "slug": "barshitakli",
+    "latitude": 20.52166,
+    "longitude": 77.15988,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "akola",
+    "name_en": "Murtijapur",
+    "slug": "murtijapur",
+    "latitude": 20.7238,
+    "longitude": 77.4282,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "akola",
+    "name_en": "Patur",
+    "slug": "patur",
+    "latitude": 20.42556,
+    "longitude": 76.86326,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "akola",
+    "name_en": "Telhara",
+    "slug": "telhara",
+    "latitude": 21.03764,
+    "longitude": 76.86615,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "amravati",
+    "name_en": "Achalpur",
+    "slug": "achalpur",
+    "latitude": 21.24176,
+    "longitude": 77.42606,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "amravati",
+    "name_en": "Amravati",
+    "slug": "amravati",
+    "latitude": 20.98128,
+    "longitude": 77.7997,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "amravati",
+    "name_en": "Anjangaon Surji",
+    "slug": "anjangaon-surji",
+    "latitude": 21.11556,
+    "longitude": 77.2971,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "amravati",
+    "name_en": "Bhatkuli",
+    "slug": "bhatkuli",
+    "latitude": 20.98703,
+    "longitude": 77.58948,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "amravati",
+    "name_en": "Chandur Railway",
+    "slug": "chandur-railway",
+    "latitude": 20.76607,
+    "longitude": 77.97321,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "amravati",
+    "name_en": "Chandurbazar",
+    "slug": "chandurbazar",
+    "latitude": 21.26298,
+    "longitude": 77.67048,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "amravati",
+    "name_en": "Chikhaldara",
+    "slug": "chikhaldara",
+    "latitude": 21.47575,
+    "longitude": 77.27471,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "amravati",
+    "name_en": "Daryapur",
+    "slug": "daryapur",
+    "latitude": 20.96395,
+    "longitude": 77.33256,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "amravati",
+    "name_en": "Dhamangaon Railway",
+    "slug": "dhamangaon-railway",
+    "latitude": 20.75195,
+    "longitude": 78.18927,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "amravati",
+    "name_en": "Dharni",
+    "slug": "dharni",
+    "latitude": 21.45687,
+    "longitude": 76.88085,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "amravati",
+    "name_en": "Morshi",
+    "slug": "morshi",
+    "latitude": 21.28061,
+    "longitude": 77.94375,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "amravati",
+    "name_en": "Nandgaon-Khandeshwar",
+    "slug": "nandgaon-khandeshwar",
+    "latitude": 20.69875,
+    "longitude": 77.76289,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "amravati",
+    "name_en": "Teosa",
+    "slug": "teosa",
+    "latitude": 20.98994,
+    "longitude": 78.03134,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "amravati",
+    "name_en": "Warud",
+    "slug": "warud",
+    "latitude": 21.46988,
+    "longitude": 78.28221,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "beed",
+    "name_en": "Ambejogai",
+    "slug": "ambejogai",
+    "latitude": 18.75962,
+    "longitude": 76.46298,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "beed",
+    "name_en": "Ashti",
+    "slug": "ashti",
+    "latitude": 18.88745,
+    "longitude": 75.06595,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "beed",
+    "name_en": "Bid",
+    "slug": "bid",
+    "latitude": 18.89428,
+    "longitude": 75.75367,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "beed",
+    "name_en": "Dharur",
+    "slug": "dharur",
+    "latitude": 18.88261,
+    "longitude": 76.13768,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "beed",
+    "name_en": "Georai",
+    "slug": "georai",
+    "latitude": 19.26309,
+    "longitude": 75.7431,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "beed",
+    "name_en": "Kaij",
+    "slug": "kaij",
+    "latitude": 18.71779,
+    "longitude": 76.03955,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "beed",
+    "name_en": "Manjlegaon",
+    "slug": "manjlegaon",
+    "latitude": 19.14098,
+    "longitude": 76.17171,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "beed",
+    "name_en": "Parli",
+    "slug": "parli",
+    "latitude": 19.01835,
+    "longitude": 76.37401,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "beed",
+    "name_en": "Patoda",
+    "slug": "patoda",
+    "latitude": 18.83771,
+    "longitude": 75.46363,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "beed",
+    "name_en": "Shirur (Kasar)",
+    "slug": "shirur-kasar",
+    "latitude": 19.03333,
+    "longitude": 75.45258,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "beed",
+    "name_en": "Wadwani",
+    "slug": "wadwani",
+    "latitude": 19.00189,
+    "longitude": 76.08945,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "bhandara",
+    "name_en": "Bhandara",
+    "slug": "bhandara",
+    "latitude": 21.11637,
+    "longitude": 79.6603,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "bhandara",
+    "name_en": "Lakhandur",
+    "slug": "lakhandur",
+    "latitude": 20.7905,
+    "longitude": 79.81314,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "bhandara",
+    "name_en": "Lakhani",
+    "slug": "lakhani",
+    "latitude": 21.01804,
+    "longitude": 79.87105,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "bhandara",
+    "name_en": "Mohadi",
+    "slug": "mohadi",
+    "latitude": 21.3153,
+    "longitude": 79.6378,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "bhandara",
+    "name_en": "Pauni",
+    "slug": "pauni",
+    "latitude": 20.83938,
+    "longitude": 79.65192,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "bhandara",
+    "name_en": "Sakoli",
+    "slug": "sakoli",
+    "latitude": 21.10226,
+    "longitude": 79.98096,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "bhandara",
+    "name_en": "Tumsar",
+    "slug": "tumsar",
+    "latitude": 21.40659,
+    "longitude": 79.76673,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "buldhana",
+    "name_en": "Buldana",
+    "slug": "buldana",
+    "latitude": 20.45692,
+    "longitude": 76.09579,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "buldhana",
+    "name_en": "Chikhli",
+    "slug": "chikhli",
+    "latitude": 20.35903,
+    "longitude": 76.33995,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "buldhana",
+    "name_en": "Deolgaon Raja",
+    "slug": "deolgaon-raja",
+    "latitude": 20.06831,
+    "longitude": 76.15433,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "buldhana",
+    "name_en": "Jalgaon (Jamod)",
+    "slug": "jalgaon-jamod",
+    "latitude": 21.06033,
+    "longitude": 76.49402,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "buldhana",
+    "name_en": "Khamgaon",
+    "slug": "khamgaon",
+    "latitude": 20.60475,
+    "longitude": 76.54542,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "buldhana",
+    "name_en": "Lonar",
+    "slug": "lonar",
+    "latitude": 19.98339,
+    "longitude": 76.49177,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "buldhana",
+    "name_en": "Malkapur",
+    "slug": "malkapur",
+    "latitude": 20.89262,
+    "longitude": 76.20406,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "buldhana",
+    "name_en": "Mehkar",
+    "slug": "mehkar",
+    "latitude": 20.26242,
+    "longitude": 76.63291,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "buldhana",
+    "name_en": "Motala",
+    "slug": "motala",
+    "latitude": 20.68541,
+    "longitude": 76.14705,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "buldhana",
+    "name_en": "Nandura",
+    "slug": "nandura",
+    "latitude": 20.81365,
+    "longitude": 76.38705,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "buldhana",
+    "name_en": "Sangrampur",
+    "slug": "sangrampur",
+    "latitude": 21.09959,
+    "longitude": 76.70964,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "buldhana",
+    "name_en": "Shegaon",
+    "slug": "shegaon",
+    "latitude": 20.77634,
+    "longitude": 76.61217,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "buldhana",
+    "name_en": "Sindkhed Raja",
+    "slug": "sindkhed-raja",
+    "latitude": 20.0567,
+    "longitude": 76.29469,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chandrapur",
+    "name_en": "Ballarpur",
+    "slug": "ballarpur",
+    "latitude": 19.85677,
+    "longitude": 79.488,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chandrapur",
+    "name_en": "Bhadravati",
+    "slug": "bhadravati",
+    "latitude": 20.16641,
+    "longitude": 79.17262,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chandrapur",
+    "name_en": "Brahmapuri",
+    "slug": "brahmapuri",
+    "latitude": 20.5192,
+    "longitude": 79.86117,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chandrapur",
+    "name_en": "Chandrapur",
+    "slug": "chandrapur",
+    "latitude": 20.02814,
+    "longitude": 79.35731,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chandrapur",
+    "name_en": "Chimur",
+    "slug": "chimur",
+    "latitude": 20.5143,
+    "longitude": 79.36045,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chandrapur",
+    "name_en": "Gondpipri",
+    "slug": "gondpipri",
+    "latitude": 19.66865,
+    "longitude": 79.62751,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chandrapur",
+    "name_en": "Jiwati",
+    "slug": "jiwati",
+    "latitude": 19.58621,
+    "longitude": 79.11227,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chandrapur",
+    "name_en": "Korpana",
+    "slug": "korpana",
+    "latitude": 19.77911,
+    "longitude": 79.08061,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chandrapur",
+    "name_en": "Mul",
+    "slug": "mul",
+    "latitude": 20.05419,
+    "longitude": 79.72982,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chandrapur",
+    "name_en": "Nagbhir",
+    "slug": "nagbhir",
+    "latitude": 20.51624,
+    "longitude": 79.63869,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chandrapur",
+    "name_en": "Pombhurna",
+    "slug": "pombhurna",
+    "latitude": 19.85021,
+    "longitude": 79.64725,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chandrapur",
+    "name_en": "Rajura",
+    "slug": "rajura",
+    "latitude": 19.70031,
+    "longitude": 79.30763,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chandrapur",
+    "name_en": "Sawali",
+    "slug": "sawali",
+    "latitude": 20.13979,
+    "longitude": 79.81825,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chandrapur",
+    "name_en": "Sindewahi",
+    "slug": "sindewahi",
+    "latitude": 20.28021,
+    "longitude": 79.61319,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chandrapur",
+    "name_en": "Warora",
+    "slug": "warora",
+    "latitude": 20.32726,
+    "longitude": 79.00705,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chhatrapati-sambhajinagar",
+    "name_en": "Aurangabad",
+    "slug": "aurangabad",
+    "latitude": 19.84878,
+    "longitude": 75.43677,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chhatrapati-sambhajinagar",
+    "name_en": "Gangapur",
+    "slug": "gangapur",
+    "latitude": 19.7955,
+    "longitude": 75.07801,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chhatrapati-sambhajinagar",
+    "name_en": "Kannad",
+    "slug": "kannad",
+    "latitude": 20.24896,
+    "longitude": 75.18921,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chhatrapati-sambhajinagar",
+    "name_en": "Khuldabad",
+    "slug": "khuldabad",
+    "latitude": 20.09003,
+    "longitude": 75.21623,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chhatrapati-sambhajinagar",
+    "name_en": "Paithan",
+    "slug": "paithan",
+    "latitude": 19.58304,
+    "longitude": 75.42947,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chhatrapati-sambhajinagar",
+    "name_en": "Phulambri",
+    "slug": "phulambri",
+    "latitude": 20.08504,
+    "longitude": 75.43275,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chhatrapati-sambhajinagar",
+    "name_en": "Sillod",
+    "slug": "sillod",
+    "latitude": 20.31924,
+    "longitude": 75.58708,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chhatrapati-sambhajinagar",
+    "name_en": "Soegaon",
+    "slug": "soegaon",
+    "latitude": 20.53757,
+    "longitude": 75.31778,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "chhatrapati-sambhajinagar",
+    "name_en": "Vaijapur",
+    "slug": "vaijapur",
+    "latitude": 19.94743,
+    "longitude": 74.83012,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "dharashiv",
+    "name_en": "Bhum",
+    "slug": "bhum",
+    "latitude": 18.54601,
+    "longitude": 75.61633,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "dharashiv",
+    "name_en": "Kalamb",
+    "slug": "kalamb",
+    "latitude": 18.47193,
+    "longitude": 76.08596,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "dharashiv",
+    "name_en": "Lohara",
+    "slug": "lohara",
+    "latitude": 17.90093,
+    "longitude": 76.38155,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "dharashiv",
+    "name_en": "Osmanabad",
+    "slug": "osmanabad",
+    "latitude": 18.22148,
+    "longitude": 76.12296,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "dharashiv",
+    "name_en": "Paranda",
+    "slug": "paranda",
+    "latitude": 18.37871,
+    "longitude": 75.53263,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "dharashiv",
+    "name_en": "Tuljapur",
+    "slug": "tuljapur",
+    "latitude": 17.87661,
+    "longitude": 76.10457,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "dharashiv",
+    "name_en": "Umarga",
+    "slug": "umarga",
+    "latitude": 17.83913,
+    "longitude": 76.5886,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "dharashiv",
+    "name_en": "Washi",
+    "slug": "washi",
+    "latitude": 18.53315,
+    "longitude": 75.8055,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "dhule",
+    "name_en": "Dhule",
+    "slug": "dhule",
+    "latitude": 20.88025,
+    "longitude": 74.70303,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "dhule",
+    "name_en": "Sakri",
+    "slug": "sakri",
+    "latitude": 21.0335,
+    "longitude": 74.24596,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "dhule",
+    "name_en": "Shirpur",
+    "slug": "shirpur",
+    "latitude": 21.41112,
+    "longitude": 74.94192,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "dhule",
+    "name_en": "Sindkhede",
+    "slug": "sindkhede",
+    "latitude": 21.24776,
+    "longitude": 74.71794,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "gadchiroli",
+    "name_en": "Aheri",
+    "slug": "aheri",
+    "latitude": 19.30572,
+    "longitude": 80.16383,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "gadchiroli",
+    "name_en": "Armori",
+    "slug": "armori",
+    "latitude": 20.40714,
+    "longitude": 80.12207,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "gadchiroli",
+    "name_en": "Bhamragad",
+    "slug": "bhamragad",
+    "latitude": 19.42389,
+    "longitude": 80.59787,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "gadchiroli",
+    "name_en": "Chamorshi",
+    "slug": "chamorshi",
+    "latitude": 19.80614,
+    "longitude": 79.9516,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "gadchiroli",
+    "name_en": "Desaiganj (Vadasa)",
+    "slug": "desaiganj-vadasa",
+    "latitude": 20.62546,
+    "longitude": 80.01837,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "gadchiroli",
+    "name_en": "Dhanora",
+    "slug": "dhanora",
+    "latitude": 20.23436,
+    "longitude": 80.28878,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "gadchiroli",
+    "name_en": "Etapalli",
+    "slug": "etapalli",
+    "latitude": 19.71116,
+    "longitude": 80.42435,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "gadchiroli",
+    "name_en": "Gadchiroli",
+    "slug": "gadchiroli",
+    "latitude": 20.10577,
+    "longitude": 80.0681,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "gadchiroli",
+    "name_en": "Korchi",
+    "slug": "korchi",
+    "latitude": 20.63139,
+    "longitude": 80.4431,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "gadchiroli",
+    "name_en": "Kurkheda",
+    "slug": "kurkheda",
+    "latitude": 20.59488,
+    "longitude": 80.23955,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "gadchiroli",
+    "name_en": "Mulchera",
+    "slug": "mulchera",
+    "latitude": 19.67763,
+    "longitude": 80.00377,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "gadchiroli",
+    "name_en": "Sironcha",
+    "slug": "sironcha",
+    "latitude": 18.91695,
+    "longitude": 80.12451,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "gondia",
+    "name_en": "Amgaon",
+    "slug": "amgaon",
+    "latitude": 21.39427,
+    "longitude": 80.36126,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "gondia",
+    "name_en": "Arjuni Morgaon",
+    "slug": "arjuni-morgaon",
+    "latitude": 20.82605,
+    "longitude": 80.05753,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "gondia",
+    "name_en": "Deori",
+    "slug": "deori",
+    "latitude": 21.00117,
+    "longitude": 80.36163,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "gondia",
+    "name_en": "Gondiya",
+    "slug": "gondiya",
+    "latitude": 21.5129,
+    "longitude": 80.22927,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "gondia",
+    "name_en": "Goregaon",
+    "slug": "goregaon",
+    "latitude": 21.28953,
+    "longitude": 80.18929,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "gondia",
+    "name_en": "Sadak-Arjuni",
+    "slug": "sadak-arjuni",
+    "latitude": 21.10226,
+    "longitude": 80.17737,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "gondia",
+    "name_en": "Salekasa",
+    "slug": "salekasa",
+    "latitude": 21.28734,
+    "longitude": 80.53566,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "gondia",
+    "name_en": "Tirora",
+    "slug": "tirora",
+    "latitude": 21.39043,
+    "longitude": 79.94507,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "hingoli",
+    "name_en": "Aundha (Nagnath)",
+    "slug": "aundha-nagnath",
+    "latitude": 19.56392,
+    "longitude": 77.0656,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "hingoli",
+    "name_en": "Basmath",
+    "slug": "basmath",
+    "latitude": 19.31213,
+    "longitude": 77.10595,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "hingoli",
+    "name_en": "Hingoli",
+    "slug": "hingoli",
+    "latitude": 19.80381,
+    "longitude": 77.18029,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "hingoli",
+    "name_en": "Kalamnuri",
+    "slug": "kalamnuri",
+    "latitude": 19.57252,
+    "longitude": 77.34572,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "hingoli",
+    "name_en": "Sengaon",
+    "slug": "sengaon",
+    "latitude": 19.81962,
+    "longitude": 76.7945,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalgaon",
+    "name_en": "Amalner",
+    "slug": "amalner",
+    "latitude": 21.07633,
+    "longitude": 75.04375,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalgaon",
+    "name_en": "Bhadgaon",
+    "slug": "bhadgaon",
+    "latitude": 20.6557,
+    "longitude": 75.12941,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalgaon",
+    "name_en": "Bhusawal",
+    "slug": "bhusawal",
+    "latitude": 20.99184,
+    "longitude": 75.83922,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalgaon",
+    "name_en": "Bodvad",
+    "slug": "bodvad",
+    "latitude": 20.87703,
+    "longitude": 75.98204,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalgaon",
+    "name_en": "Chalisgaon",
+    "slug": "chalisgaon",
+    "latitude": 20.50174,
+    "longitude": 74.96516,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalgaon",
+    "name_en": "Chopda",
+    "slug": "chopda",
+    "latitude": 21.27431,
+    "longitude": 75.33957,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalgaon",
+    "name_en": "Dharangaon",
+    "slug": "dharangaon",
+    "latitude": 21.02876,
+    "longitude": 75.36682,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalgaon",
+    "name_en": "Erandol",
+    "slug": "erandol",
+    "latitude": 20.86549,
+    "longitude": 75.35253,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalgaon",
+    "name_en": "Jalgaon",
+    "slug": "jalgaon",
+    "latitude": 20.98214,
+    "longitude": 75.60373,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalgaon",
+    "name_en": "Jamner",
+    "slug": "jamner",
+    "latitude": 20.7344,
+    "longitude": 75.80306,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalgaon",
+    "name_en": "Muktainagar (Edlabad)",
+    "slug": "muktainagar-edlabad",
+    "latitude": 21.08596,
+    "longitude": 76.06462,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalgaon",
+    "name_en": "Pachora",
+    "slug": "pachora",
+    "latitude": 20.65795,
+    "longitude": 75.40329,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalgaon",
+    "name_en": "Parola",
+    "slug": "parola",
+    "latitude": 20.83157,
+    "longitude": 75.11471,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalgaon",
+    "name_en": "Raver",
+    "slug": "raver",
+    "latitude": 21.22594,
+    "longitude": 75.99776,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalgaon",
+    "name_en": "Yawal",
+    "slug": "yawal",
+    "latitude": 21.22594,
+    "longitude": 75.6948,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalna",
+    "name_en": "Ambad",
+    "slug": "ambad",
+    "latitude": 19.56291,
+    "longitude": 75.7706,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalna",
+    "name_en": "Badnapur",
+    "slug": "badnapur",
+    "latitude": 19.90148,
+    "longitude": 75.74399,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalna",
+    "name_en": "Bhokardan",
+    "slug": "bhokardan",
+    "latitude": 20.29702,
+    "longitude": 75.80438,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalna",
+    "name_en": "Ghansawangi",
+    "slug": "ghansawangi",
+    "latitude": 19.49249,
+    "longitude": 76.00766,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalna",
+    "name_en": "Jafferabad",
+    "slug": "jafferabad",
+    "latitude": 20.18024,
+    "longitude": 76.02961,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalna",
+    "name_en": "Jalna",
+    "slug": "jalna",
+    "latitude": 19.83067,
+    "longitude": 76.06147,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalna",
+    "name_en": "Mantha",
+    "slug": "mantha",
+    "latitude": 19.73102,
+    "longitude": 76.33411,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "jalna",
+    "name_en": "Partur",
+    "slug": "partur",
+    "latitude": 19.48177,
+    "longitude": 76.25844,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "kolhapur",
+    "name_en": "Ajra",
+    "slug": "ajra",
+    "latitude": 16.15567,
+    "longitude": 74.21916,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "kolhapur",
+    "name_en": "Bavda",
+    "slug": "bavda",
+    "latitude": 16.59513,
+    "longitude": 73.91154,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "kolhapur",
+    "name_en": "Bhudargad",
+    "slug": "bhudargad",
+    "latitude": 16.24933,
+    "longitude": 74.12392,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "kolhapur",
+    "name_en": "Chandgad",
+    "slug": "chandgad",
+    "latitude": 15.9007,
+    "longitude": 74.24169,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "kolhapur",
+    "name_en": "Gadhinglaj",
+    "slug": "gadhinglaj",
+    "latitude": 16.13594,
+    "longitude": 74.40674,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "kolhapur",
+    "name_en": "Hatkanangle",
+    "slug": "hatkanangle",
+    "latitude": 16.74938,
+    "longitude": 74.37473,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "kolhapur",
+    "name_en": "Kagal",
+    "slug": "kagal",
+    "latitude": 16.43929,
+    "longitude": 74.23718,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "kolhapur",
+    "name_en": "Karvir",
+    "slug": "karvir",
+    "latitude": 16.64388,
+    "longitude": 74.18834,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "kolhapur",
+    "name_en": "Panhala",
+    "slug": "panhala",
+    "latitude": 16.75444,
+    "longitude": 74.03856,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "kolhapur",
+    "name_en": "Radhanagari",
+    "slug": "radhanagari",
+    "latitude": 16.41708,
+    "longitude": 73.97688,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "kolhapur",
+    "name_en": "Shahuwadi",
+    "slug": "shahuwadi",
+    "latitude": 16.96068,
+    "longitude": 73.89171,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "kolhapur",
+    "name_en": "Shirol",
+    "slug": "shirol",
+    "latitude": 16.70932,
+    "longitude": 74.57039,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "latur",
+    "name_en": "Ahmadpur",
+    "slug": "ahmadpur",
+    "latitude": 18.69334,
+    "longitude": 76.88487,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "latur",
+    "name_en": "Ausa",
+    "slug": "ausa",
+    "latitude": 18.18929,
+    "longitude": 76.45615,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "latur",
+    "name_en": "Chakur",
+    "slug": "chakur",
+    "latitude": 18.52121,
+    "longitude": 76.8458,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "latur",
+    "name_en": "Deoni",
+    "slug": "deoni",
+    "latitude": 18.24771,
+    "longitude": 77.01506,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "latur",
+    "name_en": "Jalkot",
+    "slug": "jalkot",
+    "latitude": 18.57091,
+    "longitude": 77.17458,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "latur",
+    "name_en": "Latur",
+    "slug": "latur",
+    "latitude": 18.42404,
+    "longitude": 76.48664,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "latur",
+    "name_en": "Nilanga",
+    "slug": "nilanga",
+    "latitude": 18.08427,
+    "longitude": 76.8081,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "latur",
+    "name_en": "Renapur",
+    "slug": "renapur",
+    "latitude": 18.58004,
+    "longitude": 76.54885,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "latur",
+    "name_en": "Shirur-Anantpal",
+    "slug": "shirur-anantpal",
+    "latitude": 18.32512,
+    "longitude": 76.81927,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "latur",
+    "name_en": "Udgir",
+    "slug": "udgir",
+    "latitude": 18.43695,
+    "longitude": 77.11045,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "mumbai-city",
+    "name_en": "Mumbai City",
+    "slug": "mumbai-city",
+    "latitude": 18.9557,
+    "longitude": 72.85524,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "mumbai-suburban",
+    "name_en": "Mumbai Suburban",
+    "slug": "mumbai-suburban",
+    "latitude": 19.12501,
+    "longitude": 72.89467,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nagpur",
+    "name_en": "Bhiwapur",
+    "slug": "bhiwapur",
+    "latitude": 20.74605,
+    "longitude": 79.38904,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nagpur",
+    "name_en": "Hingna",
+    "slug": "hingna",
+    "latitude": 20.99095,
+    "longitude": 78.87314,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nagpur",
+    "name_en": "Kalameshwar",
+    "slug": "kalameshwar",
+    "latitude": 21.26488,
+    "longitude": 78.8791,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nagpur",
+    "name_en": "Kamptee",
+    "slug": "kamptee",
+    "latitude": 21.15224,
+    "longitude": 79.25443,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nagpur",
+    "name_en": "Katol",
+    "slug": "katol",
+    "latitude": 21.2148,
+    "longitude": 78.63714,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nagpur",
+    "name_en": "Kuhi",
+    "slug": "kuhi",
+    "latitude": 20.96133,
+    "longitude": 79.50378,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nagpur",
+    "name_en": "Mauda",
+    "slug": "mauda",
+    "latitude": 21.23018,
+    "longitude": 79.41818,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nagpur",
+    "name_en": "Nagpur (Rural)",
+    "slug": "nagpur-rural",
+    "latitude": 21.13709,
+    "longitude": 78.81005,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nagpur",
+    "name_en": "Nagpur (Urban)",
+    "slug": "nagpur-urban",
+    "latitude": 21.14026,
+    "longitude": 79.08918,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nagpur",
+    "name_en": "Narkhed",
+    "slug": "narkhed",
+    "latitude": 21.37766,
+    "longitude": 78.43422,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nagpur",
+    "name_en": "Parseoni",
+    "slug": "parseoni",
+    "latitude": 21.42701,
+    "longitude": 79.13551,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nagpur",
+    "name_en": "Ramtek",
+    "slug": "ramtek",
+    "latitude": 21.49676,
+    "longitude": 79.34806,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nagpur",
+    "name_en": "Savner",
+    "slug": "savner",
+    "latitude": 21.43196,
+    "longitude": 78.88778,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nagpur",
+    "name_en": "Umred",
+    "slug": "umred",
+    "latitude": 20.85101,
+    "longitude": 79.23215,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nanded",
+    "name_en": "Ardhapur",
+    "slug": "ardhapur",
+    "latitude": 19.268,
+    "longitude": 77.41501,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nanded",
+    "name_en": "Bhokar",
+    "slug": "bhokar",
+    "latitude": 19.1923,
+    "longitude": 77.69235,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nanded",
+    "name_en": "Biloli",
+    "slug": "biloli",
+    "latitude": 18.76493,
+    "longitude": 77.69819,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nanded",
+    "name_en": "Deglur",
+    "slug": "deglur",
+    "latitude": 18.46642,
+    "longitude": 77.50084,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nanded",
+    "name_en": "Dharmabad",
+    "slug": "dharmabad",
+    "latitude": 18.91517,
+    "longitude": 77.76194,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nanded",
+    "name_en": "Hadgaon",
+    "slug": "hadgaon",
+    "latitude": 19.47836,
+    "longitude": 77.60639,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nanded",
+    "name_en": "Himayatnagar",
+    "slug": "himayatnagar",
+    "latitude": 19.40979,
+    "longitude": 77.84364,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nanded",
+    "name_en": "Kandhar",
+    "slug": "kandhar",
+    "latitude": 18.84343,
+    "longitude": 77.24932,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nanded",
+    "name_en": "Kinwat",
+    "slug": "kinwat",
+    "latitude": 19.57801,
+    "longitude": 78.24396,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nanded",
+    "name_en": "Loha",
+    "slug": "loha",
+    "latitude": 18.93377,
+    "longitude": 77.10102,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nanded",
+    "name_en": "Mahoor",
+    "slug": "mahoor",
+    "latitude": 19.79456,
+    "longitude": 77.97245,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nanded",
+    "name_en": "Mudkhed",
+    "slug": "mudkhed",
+    "latitude": 19.13913,
+    "longitude": 77.50278,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nanded",
+    "name_en": "Mukhed",
+    "slug": "mukhed",
+    "latitude": 18.57634,
+    "longitude": 77.38477,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nanded",
+    "name_en": "Naigaon (Khairgaon)",
+    "slug": "naigaon-khairgaon",
+    "latitude": 18.87349,
+    "longitude": 77.51252,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nanded",
+    "name_en": "Nanded",
+    "slug": "nanded",
+    "latitude": 19.17021,
+    "longitude": 77.29174,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nanded",
+    "name_en": "Umri",
+    "slug": "umri",
+    "latitude": 19.02245,
+    "longitude": 77.58939,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nandurbar",
+    "name_en": "Akkalkuwa",
+    "slug": "akkalkuwa",
+    "latitude": 21.69973,
+    "longitude": 74.0007,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nandurbar",
+    "name_en": "Akrani",
+    "slug": "akrani",
+    "latitude": 21.84846,
+    "longitude": 74.28099,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nandurbar",
+    "name_en": "Nandurbar",
+    "slug": "nandurbar",
+    "latitude": 21.35943,
+    "longitude": 74.28275,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nandurbar",
+    "name_en": "Nawapur",
+    "slug": "nawapur",
+    "latitude": 21.2097,
+    "longitude": 73.96156,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nandurbar",
+    "name_en": "Shahade",
+    "slug": "shahade",
+    "latitude": 21.59844,
+    "longitude": 74.56415,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nandurbar",
+    "name_en": "Talode",
+    "slug": "talode",
+    "latitude": 21.62057,
+    "longitude": 74.23408,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nashik",
+    "name_en": "Baglan",
+    "slug": "baglan",
+    "latitude": 20.69059,
+    "longitude": 74.12901,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nashik",
+    "name_en": "Chandvad",
+    "slug": "chandvad",
+    "latitude": 20.28234,
+    "longitude": 74.21231,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nashik",
+    "name_en": "Deola",
+    "slug": "deola",
+    "latitude": 20.44789,
+    "longitude": 74.25897,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nashik",
+    "name_en": "Dindori",
+    "slug": "dindori",
+    "latitude": 20.25574,
+    "longitude": 73.807,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nashik",
+    "name_en": "Igatpuri",
+    "slug": "igatpuri",
+    "latitude": 19.74387,
+    "longitude": 73.66869,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nashik",
+    "name_en": "Kalwan",
+    "slug": "kalwan",
+    "latitude": 20.5289,
+    "longitude": 73.92934,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nashik",
+    "name_en": "Malegaon",
+    "slug": "malegaon",
+    "latitude": 20.58975,
+    "longitude": 74.5721,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nashik",
+    "name_en": "Nandgaon",
+    "slug": "nandgaon",
+    "latitude": 20.33052,
+    "longitude": 74.67027,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nashik",
+    "name_en": "Nashik",
+    "slug": "nashik",
+    "latitude": 19.9721,
+    "longitude": 73.78884,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nashik",
+    "name_en": "Niphad",
+    "slug": "niphad",
+    "latitude": 20.08497,
+    "longitude": 74.10727,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nashik",
+    "name_en": "Peint",
+    "slug": "peint",
+    "latitude": 20.25908,
+    "longitude": 73.51329,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nashik",
+    "name_en": "Sinnar",
+    "slug": "sinnar",
+    "latitude": 19.80872,
+    "longitude": 74.08993,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nashik",
+    "name_en": "Surgana",
+    "slug": "surgana",
+    "latitude": 20.53944,
+    "longitude": 73.63646,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nashik",
+    "name_en": "Trimbakeshwar",
+    "slug": "trimbakeshwar",
+    "latitude": 19.99055,
+    "longitude": 73.51662,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "nashik",
+    "name_en": "Yevla",
+    "slug": "yevla",
+    "latitude": 20.08203,
+    "longitude": 74.53302,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "palghar",
+    "name_en": "Dahanu",
+    "slug": "dahanu",
+    "latitude": 19.98084,
+    "longitude": 72.92377,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "palghar",
+    "name_en": "Jawhar",
+    "slug": "jawhar",
+    "latitude": 19.91948,
+    "longitude": 73.23804,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "palghar",
+    "name_en": "Mokhada",
+    "slug": "mokhada",
+    "latitude": 19.90732,
+    "longitude": 73.37294,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "palghar",
+    "name_en": "Palghar",
+    "slug": "palghar",
+    "latitude": 19.67586,
+    "longitude": 72.82753,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "palghar",
+    "name_en": "Talasari",
+    "slug": "talasari",
+    "latitude": 20.14698,
+    "longitude": 72.89526,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "palghar",
+    "name_en": "Vada",
+    "slug": "vada",
+    "latitude": 19.64299,
+    "longitude": 73.12292,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "palghar",
+    "name_en": "Vasai",
+    "slug": "vasai",
+    "latitude": 19.44008,
+    "longitude": 72.88132,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "palghar",
+    "name_en": "Vikramgad",
+    "slug": "vikramgad",
+    "latitude": 19.81806,
+    "longitude": 73.10449,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "parbhani",
+    "name_en": "Gangakhed",
+    "slug": "gangakhed",
+    "latitude": 18.91115,
+    "longitude": 76.75591,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "parbhani",
+    "name_en": "Jintur",
+    "slug": "jintur",
+    "latitude": 19.61098,
+    "longitude": 76.74338,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "parbhani",
+    "name_en": "Manwath",
+    "slug": "manwath",
+    "latitude": 19.23743,
+    "longitude": 76.55974,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "parbhani",
+    "name_en": "Palam",
+    "slug": "palam",
+    "latitude": 18.97644,
+    "longitude": 76.95288,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "parbhani",
+    "name_en": "Parbhani",
+    "slug": "parbhani",
+    "latitude": 19.24726,
+    "longitude": 76.77461,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "parbhani",
+    "name_en": "Pathri",
+    "slug": "pathri",
+    "latitude": 19.21885,
+    "longitude": 76.42872,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "parbhani",
+    "name_en": "Purna",
+    "slug": "purna",
+    "latitude": 19.17902,
+    "longitude": 76.99317,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "parbhani",
+    "name_en": "Sailu",
+    "slug": "sailu",
+    "latitude": 19.50558,
+    "longitude": 76.50199,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "parbhani",
+    "name_en": "Sonpeth",
+    "slug": "sonpeth",
+    "latitude": 18.97853,
+    "longitude": 76.57319,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "pune",
+    "name_en": "Ambegaon",
+    "slug": "ambegaon",
+    "latitude": 19.03053,
+    "longitude": 73.94844,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "pune",
+    "name_en": "Baramati",
+    "slug": "baramati",
+    "latitude": 18.21701,
+    "longitude": 74.45233,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "pune",
+    "name_en": "Bhor",
+    "slug": "bhor",
+    "latitude": 18.21032,
+    "longitude": 73.8181,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "pune",
+    "name_en": "Daund",
+    "slug": "daund",
+    "latitude": 18.47936,
+    "longitude": 74.36324,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "pune",
+    "name_en": "Haveli",
+    "slug": "haveli",
+    "latitude": 18.50684,
+    "longitude": 74.06159,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "pune",
+    "name_en": "Indapur",
+    "slug": "indapur",
+    "latitude": 18.11563,
+    "longitude": 74.92228,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "pune",
+    "name_en": "Junnar",
+    "slug": "junnar",
+    "latitude": 19.19903,
+    "longitude": 73.97622,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "pune",
+    "name_en": "Khed",
+    "slug": "khed",
+    "latitude": 18.84864,
+    "longitude": 73.83757,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "pune",
+    "name_en": "Maval",
+    "slug": "maval",
+    "latitude": 18.78457,
+    "longitude": 73.55005,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "pune",
+    "name_en": "Mulshi",
+    "slug": "mulshi",
+    "latitude": 18.51835,
+    "longitude": 73.57672,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "pune",
+    "name_en": "Pune City",
+    "slug": "pune-city",
+    "latitude": 18.52596,
+    "longitude": 73.86676,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "pune",
+    "name_en": "Purandhar",
+    "slug": "purandhar",
+    "latitude": 18.26681,
+    "longitude": 74.08779,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "pune",
+    "name_en": "Shirur",
+    "slug": "shirur",
+    "latitude": 18.76012,
+    "longitude": 74.20874,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "pune",
+    "name_en": "Velhe",
+    "slug": "velhe",
+    "latitude": 18.30284,
+    "longitude": 73.58272,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "raigad",
+    "name_en": "Alibag",
+    "slug": "alibag",
+    "latitude": 18.6521,
+    "longitude": 72.95609,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "raigad",
+    "name_en": "Karjat",
+    "slug": "karjat",
+    "latitude": 18.96287,
+    "longitude": 73.37754,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "raigad",
+    "name_en": "Khalapur",
+    "slug": "khalapur",
+    "latitude": 18.84796,
+    "longitude": 73.27334,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "raigad",
+    "name_en": "Mahad",
+    "slug": "mahad",
+    "latitude": 18.0996,
+    "longitude": 73.46071,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "raigad",
+    "name_en": "Mangaon",
+    "slug": "mangaon",
+    "latitude": 18.29643,
+    "longitude": 73.29331,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "raigad",
+    "name_en": "Mhasla",
+    "slug": "mhasla",
+    "latitude": 18.11486,
+    "longitude": 73.15999,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "raigad",
+    "name_en": "Murud",
+    "slug": "murud",
+    "latitude": 18.40388,
+    "longitude": 72.9526,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "raigad",
+    "name_en": "Panvel",
+    "slug": "panvel",
+    "latitude": 18.96278,
+    "longitude": 73.08698,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "raigad",
+    "name_en": "Pen",
+    "slug": "pen",
+    "latitude": 18.6984,
+    "longitude": 73.13666,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "raigad",
+    "name_en": "Poladpur",
+    "slug": "poladpur",
+    "latitude": 17.96753,
+    "longitude": 73.53456,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "raigad",
+    "name_en": "Roha",
+    "slug": "roha",
+    "latitude": 18.44631,
+    "longitude": 73.13857,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "raigad",
+    "name_en": "Shrivardhan",
+    "slug": "shrivardhan",
+    "latitude": 18.12946,
+    "longitude": 73.01639,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "raigad",
+    "name_en": "Sudhagad",
+    "slug": "sudhagad",
+    "latitude": 18.57694,
+    "longitude": 73.25701,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "raigad",
+    "name_en": "Tala",
+    "slug": "tala",
+    "latitude": 18.28735,
+    "longitude": 73.14173,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "raigad",
+    "name_en": "Uran",
+    "slug": "uran",
+    "latitude": 18.87192,
+    "longitude": 72.96138,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "ratnagiri",
+    "name_en": "Chiplun",
+    "slug": "chiplun",
+    "latitude": 17.42993,
+    "longitude": 73.53089,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "ratnagiri",
+    "name_en": "Dapoli",
+    "slug": "dapoli",
+    "latitude": 17.75744,
+    "longitude": 73.21503,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "ratnagiri",
+    "name_en": "Guhagar",
+    "slug": "guhagar",
+    "latitude": 17.40739,
+    "longitude": 73.269,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "ratnagiri",
+    "name_en": "Khed",
+    "slug": "khed",
+    "latitude": 17.73274,
+    "longitude": 73.43732,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "ratnagiri",
+    "name_en": "Lanja",
+    "slug": "lanja",
+    "latitude": 16.85264,
+    "longitude": 73.58178,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "ratnagiri",
+    "name_en": "Mandangad",
+    "slug": "mandangad",
+    "latitude": 17.97645,
+    "longitude": 73.1913,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "ratnagiri",
+    "name_en": "Rajapur",
+    "slug": "rajapur",
+    "latitude": 16.63821,
+    "longitude": 73.54886,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "ratnagiri",
+    "name_en": "Ratnagiri",
+    "slug": "ratnagiri",
+    "latitude": 17.02617,
+    "longitude": 73.37607,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "ratnagiri",
+    "name_en": "Sangameshwar",
+    "slug": "sangameshwar",
+    "latitude": 17.11236,
+    "longitude": 73.60763,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "sangli",
+    "name_en": "Atpadi",
+    "slug": "atpadi",
+    "latitude": 17.42859,
+    "longitude": 74.86178,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "sangli",
+    "name_en": "Jat",
+    "slug": "jat",
+    "latitude": 17.07281,
+    "longitude": 75.33323,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "sangli",
+    "name_en": "Kadegaon",
+    "slug": "kadegaon",
+    "latitude": 17.27554,
+    "longitude": 74.37449,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "sangli",
+    "name_en": "Kavathemahankal",
+    "slug": "kavathemahankal",
+    "latitude": 17.05197,
+    "longitude": 74.89087,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "sangli",
+    "name_en": "Khanapur",
+    "slug": "khanapur",
+    "latitude": 17.2902,
+    "longitude": 74.61715,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "sangli",
+    "name_en": "Miraj",
+    "slug": "miraj",
+    "latitude": 16.85809,
+    "longitude": 74.71052,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "sangli",
+    "name_en": "Palus",
+    "slug": "palus",
+    "latitude": 17.04311,
+    "longitude": 74.43631,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "sangli",
+    "name_en": "Shirala",
+    "slug": "shirala",
+    "latitude": 17.08082,
+    "longitude": 74.02633,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "sangli",
+    "name_en": "Tasgaon",
+    "slug": "tasgaon",
+    "latitude": 17.08854,
+    "longitude": 74.68357,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "sangli",
+    "name_en": "Walwa",
+    "slug": "walwa",
+    "latitude": 17.02438,
+    "longitude": 74.28089,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "satara",
+    "name_en": "Jaoli",
+    "slug": "jaoli",
+    "latitude": 17.72593,
+    "longitude": 73.69958,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "satara",
+    "name_en": "Karad",
+    "slug": "karad",
+    "latitude": 17.3133,
+    "longitude": 74.16488,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "satara",
+    "name_en": "Khandala",
+    "slug": "khandala",
+    "latitude": 18.06374,
+    "longitude": 74.04154,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "satara",
+    "name_en": "Khatav",
+    "slug": "khatav",
+    "latitude": 17.63601,
+    "longitude": 74.39922,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "satara",
+    "name_en": "Koregaon",
+    "slug": "koregaon",
+    "latitude": 17.74058,
+    "longitude": 74.18319,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "satara",
+    "name_en": "Mahabaleshwar",
+    "slug": "mahabaleshwar",
+    "latitude": 17.89209,
+    "longitude": 73.61421,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "satara",
+    "name_en": "Man",
+    "slug": "man",
+    "latitude": 17.6796,
+    "longitude": 74.65156,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "satara",
+    "name_en": "Patan",
+    "slug": "patan",
+    "latitude": 17.36214,
+    "longitude": 73.86215,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "satara",
+    "name_en": "Phaltan",
+    "slug": "phaltan",
+    "latitude": 17.96405,
+    "longitude": 74.4144,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "satara",
+    "name_en": "Satara",
+    "slug": "satara",
+    "latitude": 17.64217,
+    "longitude": 73.96887,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "satara",
+    "name_en": "Wai",
+    "slug": "wai",
+    "latitude": 17.94287,
+    "longitude": 73.92093,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "sindhudurg",
+    "name_en": "Devgad",
+    "slug": "devgad",
+    "latitude": 16.38091,
+    "longitude": 73.50422,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "sindhudurg",
+    "name_en": "Dodamarg",
+    "slug": "dodamarg",
+    "latitude": 15.73926,
+    "longitude": 74.04581,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "sindhudurg",
+    "name_en": "Kankavli",
+    "slug": "kankavli",
+    "latitude": 16.37263,
+    "longitude": 73.74484,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "sindhudurg",
+    "name_en": "Kudal",
+    "slug": "kudal",
+    "latitude": 16.06164,
+    "longitude": 73.83567,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "sindhudurg",
+    "name_en": "Malwan",
+    "slug": "malwan",
+    "latitude": 16.13152,
+    "longitude": 73.54996,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "sindhudurg",
+    "name_en": "Sawantwadi",
+    "slug": "sawantwadi",
+    "latitude": 15.88956,
+    "longitude": 73.91349,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "sindhudurg",
+    "name_en": "Vaibhavvadi",
+    "slug": "vaibhavvadi",
+    "latitude": 16.53246,
+    "longitude": 73.76908,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "sindhudurg",
+    "name_en": "Vengurla",
+    "slug": "vengurla",
+    "latitude": 15.82929,
+    "longitude": 73.69361,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "solapur",
+    "name_en": "Akkalkot",
+    "slug": "akkalkot",
+    "latitude": 17.51378,
+    "longitude": 76.21246,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "solapur",
+    "name_en": "Barshi",
+    "slug": "barshi",
+    "latitude": 18.18531,
+    "longitude": 75.74466,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "solapur",
+    "name_en": "Karmala",
+    "slug": "karmala",
+    "latitude": 18.31964,
+    "longitude": 75.11835,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "solapur",
+    "name_en": "Madha",
+    "slug": "madha",
+    "latitude": 18.07016,
+    "longitude": 75.3618,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "solapur",
+    "name_en": "Malshiras",
+    "slug": "malshiras",
+    "latitude": 17.80804,
+    "longitude": 74.93399,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "solapur",
+    "name_en": "Mangalvedhe",
+    "slug": "mangalvedhe",
+    "latitude": 17.39902,
+    "longitude": 75.45866,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "solapur",
+    "name_en": "Mohol",
+    "slug": "mohol",
+    "latitude": 17.76994,
+    "longitude": 75.64272,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "solapur",
+    "name_en": "Pandharpur",
+    "slug": "pandharpur",
+    "latitude": 17.72348,
+    "longitude": 75.29949,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "solapur",
+    "name_en": "Sangole",
+    "slug": "sangole",
+    "latitude": 17.40975,
+    "longitude": 75.16448,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "solapur",
+    "name_en": "Solapur North",
+    "slug": "solapur-north",
+    "latitude": 17.77357,
+    "longitude": 75.87584,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "solapur",
+    "name_en": "Solapur South",
+    "slug": "solapur-south",
+    "latitude": 17.60665,
+    "longitude": 76.03601,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "thane",
+    "name_en": "Ambarnath",
+    "slug": "ambarnath",
+    "latitude": 19.14397,
+    "longitude": 73.29569,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "thane",
+    "name_en": "Bhiwandi",
+    "slug": "bhiwandi",
+    "latitude": 19.36059,
+    "longitude": 73.08052,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "thane",
+    "name_en": "Kalyan",
+    "slug": "kalyan",
+    "latitude": 19.27068,
+    "longitude": 73.23305,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "thane",
+    "name_en": "Murbad",
+    "slug": "murbad",
+    "latitude": 19.28362,
+    "longitude": 73.49732,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "thane",
+    "name_en": "Shahapur",
+    "slug": "shahapur",
+    "latitude": 19.5168,
+    "longitude": 73.41864,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "thane",
+    "name_en": "Thane",
+    "slug": "thane",
+    "latitude": 19.15402,
+    "longitude": 73.02685,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "thane",
+    "name_en": "Ulhasnagar",
+    "slug": "ulhasnagar",
+    "latitude": 19.19424,
+    "longitude": 73.19107,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "wardha",
+    "name_en": "Arvi",
+    "slug": "arvi",
+    "latitude": 20.93532,
+    "longitude": 78.28957,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "wardha",
+    "name_en": "Ashti",
+    "slug": "ashti",
+    "latitude": 21.2046,
+    "longitude": 78.183,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "wardha",
+    "name_en": "Deoli",
+    "slug": "deoli",
+    "latitude": 20.62866,
+    "longitude": 78.39751,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "wardha",
+    "name_en": "Hinganghat",
+    "slug": "hinganghat",
+    "latitude": 20.47447,
+    "longitude": 78.74196,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "wardha",
+    "name_en": "Karanja",
+    "slug": "karanja",
+    "latitude": 21.10144,
+    "longitude": 78.43244,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "wardha",
+    "name_en": "Samudrapur",
+    "slug": "samudrapur",
+    "latitude": 20.6115,
+    "longitude": 79.02407,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "wardha",
+    "name_en": "Seloo",
+    "slug": "seloo",
+    "latitude": 20.86387,
+    "longitude": 78.70609,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "wardha",
+    "name_en": "Wardha",
+    "slug": "wardha",
+    "latitude": 20.73391,
+    "longitude": 78.55664,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "washim",
+    "name_en": "Karanja",
+    "slug": "karanja",
+    "latitude": 20.55662,
+    "longitude": 77.49268,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "washim",
+    "name_en": "Malegaon",
+    "slug": "malegaon",
+    "latitude": 20.25807,
+    "longitude": 76.97615,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "washim",
+    "name_en": "Mangrulpir",
+    "slug": "mangrulpir",
+    "latitude": 20.27554,
+    "longitude": 77.31947,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "washim",
+    "name_en": "Manora",
+    "slug": "manora",
+    "latitude": 20.22819,
+    "longitude": 77.55172,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "washim",
+    "name_en": "Risod",
+    "slug": "risod",
+    "latitude": 20.03723,
+    "longitude": 76.83419,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "washim",
+    "name_en": "Washim",
+    "slug": "washim",
+    "latitude": 20.08539,
+    "longitude": 77.18082,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "yavatmal",
+    "name_en": "Arni",
+    "slug": "arni",
+    "latitude": 20.05372,
+    "longitude": 77.99446,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "yavatmal",
+    "name_en": "Babulgaon",
+    "slug": "babulgaon",
+    "latitude": 20.57395,
+    "longitude": 78.14071,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "yavatmal",
+    "name_en": "Darwha",
+    "slug": "darwha",
+    "latitude": 20.32686,
+    "longitude": 77.77766,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "yavatmal",
+    "name_en": "Digras",
+    "slug": "digras",
+    "latitude": 20.10063,
+    "longitude": 77.76631,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "yavatmal",
+    "name_en": "Ghatanji",
+    "slug": "ghatanji",
+    "latitude": 20.01856,
+    "longitude": 78.2764,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "yavatmal",
+    "name_en": "Kalamb",
+    "slug": "kalamb",
+    "latitude": 20.36753,
+    "longitude": 78.3409,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "yavatmal",
+    "name_en": "Kelapur",
+    "slug": "kelapur",
+    "latitude": 20.01409,
+    "longitude": 78.5339,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "yavatmal",
+    "name_en": "Mahagaon",
+    "slug": "mahagaon",
+    "latitude": 19.83082,
+    "longitude": 77.76085,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "yavatmal",
+    "name_en": "Maregaon",
+    "slug": "maregaon",
+    "latitude": 20.12414,
+    "longitude": 78.76788,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "yavatmal",
+    "name_en": "Ner",
+    "slug": "ner",
+    "latitude": 20.48979,
+    "longitude": 77.81082,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "yavatmal",
+    "name_en": "Pusad",
+    "slug": "pusad",
+    "latitude": 19.88636,
+    "longitude": 77.48431,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "yavatmal",
+    "name_en": "Ralegaon",
+    "slug": "ralegaon",
+    "latitude": 20.32785,
+    "longitude": 78.60296,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "yavatmal",
+    "name_en": "Umarkhed",
+    "slug": "umarkhed",
+    "latitude": 19.59632,
+    "longitude": 77.91427,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "yavatmal",
+    "name_en": "Wani",
+    "slug": "wani",
+    "latitude": 19.97548,
+    "longitude": 78.95838,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "yavatmal",
+    "name_en": "Yavatmal",
+    "slug": "yavatmal",
+    "latitude": 20.32266,
+    "longitude": 78.11667,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  },
+  {
+    "district_slug": "yavatmal",
+    "name_en": "Zari-Jamani",
+    "slug": "zari-jamani",
+    "latitude": 19.88439,
+    "longitude": 78.70343,
+    "source_url": "https://raw.githubusercontent.com/datta07/INDIAN-SHAPEFILES/master/STATES/MAHARASHTRA/MAHARASHTRA_SUBDISTRICTS.geojson",
+    "has_verified_boundary": true
+  }
+]
