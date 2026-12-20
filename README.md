@@ -87,7 +87,7 @@ If the Windows sandbox blocks Playwright's server cleanup, run its fixtures in s
 | Districts with bundled cover photos | 36 of 36 |
 | Temple entries with matched bundled photos | 41 of 56 |
 
-The frontend photo collection contains 70 local images, with source pages and photographer or publisher credits in [the photo manifest](frontend/src/data/photoReferences.json). District cards, destination cards, carousels, thumbnails, and detail drawers share these references. The remaining 15 temple entries use an explicitly labelled district view when an exact image is missing or cannot load; a district view is not presented as a photograph of that temple. Empty visitor-information fields are omitted from the detail drawer.
+The frontend photo collection contains 69 local images, with source pages and photographer or publisher credits in [the photo manifest](frontend/src/data/photoReferences.json). District cards, destination cards, carousels, thumbnails, and detail drawers share these references. The remaining 15 temple entries use an explicitly labelled district view when an exact image is missing or cannot load; a district view is not presented as a photograph of that temple. Empty visitor-information fields are omitted from the detail drawer.
 
 Photo credits are linked from the footer and detail views. Existing Wikimedia images retain their recorded licenses; official tourism references retain the source website's terms and are not assigned a new open license. To validate the bundled assets without network access, run `.\.venv\Scripts\python.exe scripts/download_photos.py --check`. Running the script without `--check` downloads missing images that have a recorded download URL in the manifest.
 
