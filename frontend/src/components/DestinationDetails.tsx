@@ -6,8 +6,9 @@ import { useApp } from '../context/app'
 import { useResource } from '../hooks/data'
 import { api, directions, query, safeUrl } from '../services/api'
 import { destinationPhoto } from '../services/photos'
+import { districtPhoto } from '../services/districtPhotos'
 import type { DestinationDetail, TripItem } from '../types'
-import { FavouriteButton, Photo } from './PlaceCard'
+import { DestinationPhoto, FavouriteButton, Photo } from './PlaceCard'
 import { DetailDrawer, Failure, Loading } from './common'
 import { Reviews } from './Reviews'
 import { cinematicEase, motionTiming } from './cinema/motion'
@@ -65,27 +66,29 @@ export function DestinationDetails({ slug, onClose, onOpen }: { slug: string; on
   const sharedPhoto = params.get('slide') === slug && params.get('district') && !reduced ? `destination-photo-${params.get('district')}-${slug}` : undefined
   const result = useResource<DestinationDetail>(`/destinations/${encodeURIComponent(slug)}`)
   const [adding, setAdding] = useState(false)
+  const [showingReference, setShowingReference] = useState(false)
   const place = result.data
   const history = place && ((language === 'mr' && place.historical_information_mr) || place.historical_information)
   const description = place && ((language === 'mr' && place.description_mr) || place.description_en)
   const source = safeUrl(place?.source_url)
   const cover = destinationPhoto(slug)
+  const photoCredit = showingReference && place ? districtPhoto(place.district) : cover
   const fields = place ? [
     ['detail.openingHours', [place.opening_time, place.closing_time].filter(Boolean).join(' – ')],
     ['detail.entryFee', place.entry_fee], ['detail.bestSeason', place.best_time_to_visit],
     ['detail.travelInfo', place.travel_information], ['detail.accessibility', place.accessibility_information],
     ['detail.coordinates', place.coordinates_verified ? `${place.latitude.toFixed(5)}, ${place.longitude.toFixed(5)}` : t('ui.coordinatesPending')],
-  ] : []
+  ].filter(([, value]) => value != null && value !== '') : []
   return <DetailDrawer title={place ? name(place) : t('editorial.visit')} onClose={onClose}>
     {result.loading && <Loading />}
     {result.error && <Failure message={result.error.message} retry={result.retry} />}
     {place && <>
-      <div className="detail-context"><MapPin size={16} />{name(place.district)} · {place.taluka ? name(place.taluka) : t('ui.unassigned')} · {name(place.category)}
+      <div className="detail-context"><MapPin size={16} />{name(place.district)}{place.taluka && ` · ${name(place.taluka)}`} · {name(place.category)}
         {place.average_rating != null && place.review_count > 0 && <span className="rating"><Star size={15} />{place.average_rating.toFixed(1)} · {t('ui.reviewCount', { count: place.review_count })}</span>}
       </div>
       <div className="detail-gallery">
-        {(cover || !place.images.length || sharedPhoto) && <figure><motion.div className="detail-shared-photo" layoutId={sharedPhoto} style={{ borderRadius: 20 }} transition={{ duration: motionTiming.slide, ease: cinematicEase }}><Photo url={cover?.url ?? place.image_url} alt={name(place)} category={place.category.slug} eager /></motion.div>
-          {cover ? <figcaption><a href={cover.source} target="_blank" rel="noreferrer">{cover.author} · {cover.license}</a></figcaption>
+        {(cover || !place.images.length || sharedPhoto) && <figure><motion.div className="detail-shared-photo" layoutId={sharedPhoto} style={{ borderRadius: 20 }} transition={{ duration: motionTiming.slide, ease: cinematicEase }}><DestinationPhoto key={slug} place={place} eager onReferenceChange={setShowingReference} /></motion.div>
+          {photoCredit ? <figcaption><a href={photoCredit.source} target="_blank" rel="noreferrer">{photoCredit.author} · {photoCredit.license}</a></figcaption>
             : place.image_attribution && <figcaption>{place.image_attribution}{place.image_license && ` · ${place.image_license}`}</figcaption>}
         </figure>}
         {place.images.filter((image) => !(cover || sharedPhoto) || image.image_url !== place.image_url).map((image) => <figure key={image.id}>
@@ -99,19 +102,20 @@ export function DestinationDetails({ slug, onClose, onOpen }: { slug: string; on
       </div>
       {adding && <TripAdder place={place} onClose={() => setAdding(false)} />}
       <section className="detail-section"><h3>{t('detail.overview')}</h3><p className="preserve-lines">{description}</p></section>
-      {history !== description && <section className="detail-section"><h3>{t('detail.historyCulture')}</h3><p className="preserve-lines">{history || t('ui.unavailable')}</p></section>}
-      <section className="detail-section"><h3>{t('detail.visitInfo')}</h3><dl className="visit-grid">
-        {fields.map(([label, value]) => <div key={label}><dt>{t(label!)}</dt><dd className={label === 'detail.coordinates' && place.coordinates_verified ? 'technical' : undefined}>{value || t('ui.unavailable')}</dd></div>)}
-      </dl></section>
+      {history && history !== description && <section className="detail-section"><h3>{t('detail.historyCulture')}</h3><p className="preserve-lines">{history}</p></section>}
+      {!!fields.length && <section className="detail-section"><h3>{t('detail.visitInfo')}</h3><dl className="visit-grid">
+        {fields.map(([label, value]) => <div key={label}><dt>{t(label!)}</dt><dd className={label === 'detail.coordinates' && place.coordinates_verified ? 'technical' : undefined}>{value}</dd></div>)}
+      </dl></section>}
       {place.coordinates_verified && <section className="detail-section"><h3>{t('detail.locationMap')}</h3>
         <Suspense fallback={<Loading />}><LocationMap title={name(place)} latitude={place.latitude} longitude={place.longitude} /></Suspense>
       </section>}
       {!!place.nearby_destinations.length && <section className="detail-section"><h3>{t('detail.nearbyAttractions')}</h3><ul className="nearby-list">
         {place.nearby_destinations.map((item) => <li key={item.id}><button className="text-link" onClick={() => onOpen(item.slug)}>{name(item)} <ArrowUpRight size={15} /></button></li>)}
       </ul></section>}
-      <section className="detail-section"><h3>{t('detail.provenance')}</h3><p>{t('detail.source')} · {source ? <a className="text-link" target="_blank" rel="noreferrer" href={source}>{place.source_name || new URL(source).hostname} <ExternalLink size={14} /></a> : t('ui.unavailable')}</p>
-        <p>{t('detail.verifiedOn')} · {place.last_verified_at || t('ui.unavailable')}</p>
-      </section>
+      {(source || place.last_verified_at) && <section className="detail-section"><h3>{t('detail.provenance')}</h3>
+        {source && <p>{t('detail.source')} · <a className="text-link" target="_blank" rel="noreferrer" href={source}>{place.source_name || new URL(source).hostname} <ExternalLink size={14} /></a></p>}
+        {place.last_verified_at && <p>{t('detail.verifiedOn')} · {place.last_verified_at}</p>}
+      </section>}
     </>}
     <Reviews key={slug} slug={slug} onChanged={result.retry} />
   </DetailDrawer>

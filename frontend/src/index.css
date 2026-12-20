@@ -265,7 +265,10 @@ h1, h2, h3 { font-family: Fraunces, 'Noto Sans Devanagari', Georgia, serif; colo
 .place-card { display: grid; position: relative; grid-template-columns: 97px minmax(0, 1fr); gap: 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 8px; min-width: 0; transition: border-color .16s, box-shadow .16s; }
 .place-card:hover { border-color: var(--teal); box-shadow: var(--shadow); }
 .place-card.card-selected { border-color: var(--teal); outline: 2px solid var(--teal); outline-offset: -3px; }
-.place-photo { overflow: hidden; align-self: stretch; min-height: 105px; border-radius: 7px; background: var(--soft); }
+.place-photo { position: relative; overflow: hidden; align-self: stretch; min-height: 105px; border-radius: 7px; background: var(--soft); }
+.detail-shared-photo { position: relative; }
+.photo-reference-label { position: absolute; left: 10px; bottom: 10px; z-index: 1; max-width: calc(100% - 20px); padding: 4px 8px; border-radius: 6px; background: #162d27df; color: #fff; font-size: .65rem; line-height: 1.4; pointer-events: none; }
+.cinema-slide-photo .photo-reference-label { top: 12px; bottom: auto; }
 .photo-placeholder, .place-photo img { height: 100%; width: 100%; }
 .place-photo img { object-fit: cover; object-position: center; }
 .photo-placeholder { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 7px; min-height: 91px; padding: 6px; text-align: center; color: var(--heading); background: repeating-radial-gradient(ellipse at 80% 80%, transparent 0 10px, #18677712 11px 12px, transparent 13px 18px), var(--soft); }

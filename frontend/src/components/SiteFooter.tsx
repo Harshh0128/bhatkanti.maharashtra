@@ -19,7 +19,7 @@ export function SiteFooter() {
       <details><summary>{t('editorial.photoCredits')}</summary>
         <ul>{photoSlugs.map((slug) => {
           const photo = destinationPhoto(slug)!
-          return <li key={slug}><a href={photo.source} target="_blank" rel="noreferrer">{photo.file.replaceAll('_', ' ').replace(/\.jpe?g$/i, '')} · {photo.author} · {photo.license}</a></li>
+          return <li key={slug}><a href={photo.source} target="_blank" rel="noreferrer">{photo.subject} · {photo.author} · {photo.license}</a></li>
         })}</ul>
       </details>
     </div>

@@ -4,7 +4,7 @@ import { ArrowLeft, ArrowRight, MoveHorizontal } from 'lucide-react'
 import { useApp } from '../../context/app'
 import { destinationPhoto } from '../../services/photos'
 import type { DestinationCard } from '../../types'
-import { CategoryIcon, Photo } from '../PlaceCard'
+import { CategoryIcon, DestinationPhoto } from '../PlaceCard'
 import { DestinationThumbnailGallery } from './DestinationThumbnailGallery'
 import { ScrollReveal } from './ScrollReveal'
 import { cinematicEase, motionTiming } from './motion'
@@ -121,14 +121,13 @@ export function DestinationCarousel({ district, places, selected, onSelect, onOp
       }}>
       {places.map((place, index) => {
         const isActive = index === active
-        const photo = destinationPhoto(place.slug)
         return <article className={`cinema-slide${isActive ? ' is-active' : ''}`} key={place.slug} id={`slide-${place.slug}`}
           data-destination={place.slug} data-district={place.district.slug} role="group" aria-roledescription="slide"
           aria-label={t('cinema.slide', { current: index + 1, total: places.length })} aria-hidden={!isActive}>
           <motion.div className="cinema-slide-photo" layoutId={isActive && !reduced ? `destination-photo-${district}-${place.slug}` : undefined}
             transition={{ duration: motionTiming.slide, ease: cinematicEase }} style={{ borderRadius: 24 }}>
             <motion.div className="cinema-slide-parallax" animate={reduced ? undefined : { x: isActive ? '0%' : `${direction * 2}%`, scale: isActive ? 1 : 1.04 }} transition={{ duration: motionTiming.slide, ease: cinematicEase }}>
-              <Photo url={photo?.url ?? place.image_url} alt={name(place)} category={place.category.slug} eager={Math.abs(index - active) <= 1} />
+              <DestinationPhoto place={place} eager={Math.abs(index - active) <= 1} />
             </motion.div>
           </motion.div>
           <div className="cinema-slide-shade" />

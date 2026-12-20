@@ -1,9 +1,10 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { motion } from 'framer-motion'
 import { ArrowRight, Castle, Droplets, Footprints, Heart, Landmark, MapPin, Mountain, Navigation, Palmtree, PawPrint, Sparkles, Star, TreePine } from 'lucide-react'
 import { useApp } from '../context/app'
 import { directions, safeUrl } from '../services/api'
 import { destinationPhoto } from '../services/photos'
+import { districtPhoto } from '../services/districtPhotos'
 import type { DestinationCard } from '../types'
 
 const icons = {
@@ -16,14 +17,33 @@ export function CategoryIcon({ slug, size = 16 }: { slug: string; size?: number 
   return <Icon size={size} aria-hidden="true" />
 }
 
-export function Photo({ url, alt, category, eager = false }: { url?: string | null; alt: string; category: string; eager?: boolean }) {
-  const { t } = useApp()
-  const [failed, setFailed] = useState<string>()
-  const src = safeUrl(url)
-  if (src && src !== failed) return <img src={src} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" onError={() => setFailed(src)} />
-  return <div className={`photo-placeholder photo-${category}`} role="img" aria-label={t('ui.noImage')}>
-    <CategoryIcon slug={category} size={31} /><span>{t('ui.noImage')}</span>
+export function Photo({ url, alt, category, eager = false, fallback, onReferenceChange }: {
+  url?: string | null; alt: string; category: string; eager?: boolean;
+  fallback?: { url: string; label: string };
+  onReferenceChange?: (isReference: boolean) => void;
+}) {
+  const [failed, setFailed] = useState<string[]>([])
+  const primary = safeUrl(url)
+  const secondary = safeUrl(fallback?.url)
+  const src = [primary, secondary].find((candidate) => candidate && !failed.includes(candidate))
+  const isReference = !!src && src === secondary && src !== primary
+  useEffect(() => { onReferenceChange?.(isReference) }, [isReference, onReferenceChange])
+  if (src) return <><img src={src} alt={isReference ? fallback!.label : alt} loading={eager ? 'eager' : 'lazy'} decoding="async"
+    onError={() => setFailed((previous) => [...previous, src])} />
+    {isReference && alt && <span className="photo-reference-label">{fallback!.label}</span>}</>
+  return <div className={`photo-placeholder photo-${category}`} role="img" aria-label={alt || undefined} aria-hidden={!alt || undefined}>
+    <CategoryIcon slug={category} size={31} />{alt && <span>{alt}</span>}
   </div>
+}
+
+export function DestinationPhoto({ place, eager = false, decorative = false, onReferenceChange }: {
+  place: DestinationCard; eager?: boolean; decorative?: boolean; onReferenceChange?: (isReference: boolean) => void;
+}) {
+  const { name, t } = useApp()
+  const reference = districtPhoto(place.district)
+  return <Photo url={destinationPhoto(place.slug)?.url ?? place.image_url} alt={decorative ? '' : name(place)} category={place.category.slug} eager={eager}
+    onReferenceChange={onReferenceChange}
+    fallback={reference ? { url: reference.url, label: t('ui.districtPhoto', { district: name(place.district) }) } : undefined} />
 }
 
 export function FavouriteButton({ place }: { place: DestinationCard }) {
@@ -46,7 +66,7 @@ export function PlaceCard({ place, active, onSelect, onDetails, compact, index =
   place: DestinationCard; active?: boolean; onSelect?: () => void; onDetails: () => void; compact?: boolean; index?: number;
 }) {
   const { t, name, language } = useApp()
-  const image = <Photo url={destinationPhoto(place.slug)?.url ?? place.image_url} alt={name(place)} category={place.category.slug} />
+  const image = <DestinationPhoto place={place} />
   return <motion.article data-card={place.slug} className={`place-card${compact ? ' card-compact' : ' postcard'}${active ? ' card-selected' : ''}`} initial={{ opacity: 0, y: 10 }}
     animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.22, delay: Math.min(index, 5) * 0.035 }}>
     {compact ? <div className="place-photo">{image}</div>

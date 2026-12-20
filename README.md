@@ -84,6 +84,12 @@ If the Windows sandbox blocks Playwright's server cleanup, run its fixtures in s
 | Featured destinations | 93 |
 | Hidden gems | 69 |
 | Destinations with licensed photo URLs | 23 |
+| Districts with bundled cover photos | 36 of 36 |
+| Temple entries with matched bundled photos | 41 of 56 |
+
+The frontend photo collection contains 70 local images, with source pages and photographer or publisher credits in [the photo manifest](frontend/src/data/photoReferences.json). District cards, destination cards, carousels, thumbnails, and detail drawers share these references. The remaining 15 temple entries use an explicitly labelled district view when an exact image is missing or cannot load; a district view is not presented as a photograph of that temple. Empty visitor-information fields are omitted from the detail drawer.
+
+Photo credits are linked from the footer and detail views. Existing Wikimedia images retain their recorded licenses; official tourism references retain the source website's terms and are not assigned a new open license. To validate the bundled assets without network access, run `.\.venv\Scripts\python.exe scripts/download_photos.py --check`. Running the script without `--check` downloads missing images that have a recorded download URL in the manifest.
 
 - **Boundaries.** The local WGS84 files use the datta07 Indian Shapefiles MIT-licensed Census 2011 and Palghar-era geometry. District names follow the normalized names and aliases recorded in the local manifest. The manifest contains the license, source URLs, retrieval dates, upstream checksums, and processing notes. [Boundary manifest](data/sources/manifest.json), [upstream MIT license](https://github.com/datta07/INDIAN-SHAPEFILES/blob/master/LICENSE).
 - **Destinations.** The published JSON includes source links, verification dates, coordinate checks, and image licenses where available. The verification audit records 286 candidates, 231 accepted places, and 55 exclusions. The seed report records district and taluka coverage, import errors, and spatial warnings. [Verification audit](data/sources/destination_verification_audit.json), [coverage report](data/sources/coverage_report.json), [destination dataset](data/destinations/maharashtra_destinations.json).
@@ -93,7 +99,7 @@ If the Windows sandbox blocks Playwright's server cleanup, run its fixtures in s
 
 - Six districts have at least ten verified destinations. The other 30 have between one and nine. The Mumbai datasets represent each urban district as one consolidated unit. The boundary vintage may differ from current administrative subdivisions.
 - Taluka labels and destination content fall back to English where Marathi source fields are missing. Administrative editing fields are in English.
-- Places without a licensed or reachable photo show a labelled placeholder. Some visit information remains unavailable. Photos, fonts, detail basemaps, and live directions depend on network access.
+- Places without a matched or reachable photo use a labelled local district view. If both images fail, the card retains its destination name and category icon. Some visit information has not been recorded; these empty fields are hidden. Bundled photos and fonts work locally; detail basemaps, external photo URLs, and live directions depend on network access.
 - Trip itineraries link to live directions for verified stops. The app has no configured routing provider for route lengths or durations.
 
 The full specification is in [the project requirements](<requirement (1).md>). The React source is under `frontend/src`, the FastAPI application and Alembic migrations are under `backend`, and the datasets and repeatable validation and import scripts are under `data` and `scripts`.
